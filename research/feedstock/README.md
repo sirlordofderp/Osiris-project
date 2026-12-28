@@ -24,7 +24,7 @@ The collection map gives Lunar Sample Compendium PDF pages, counted from one. Th
 
 ## Verification
 
-Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 14 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
+Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 15 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
 
 NASA data remain at their originating repositories. Follow OSDR use and citation terms and the individual records' credits. No original PDFs or study archive are redistributed. OpenAI Codex assisted with source retrieval, comparison, code and documentation. The result is an evidence inventory, pending human scientific review.
 
@@ -61,3 +61,27 @@ Across six landing areas, equal-parent arithmetic means range from 4.2 to 17.1 w
 **Source check.** Compare the [workshop](https://ntrs.nasa.gov/citations/19910016787) Table 1 against the Laul80 columns in NASA's [64501](https://curator.jsc.nasa.gov/lunar/lsc/64501.pdf) and [67461](https://curator.jsc.nasa.gov/lunar/lsc/67461.pdf) sheets, both PDF p. 4 Table 1. These are attributed assay values from compilations. The original lab records were not independently verified. All 18 shared entries agree within half a workshop display unit. The K2O span is 0.045 percentage points in the Compendium and 0.04 in the workshop. Both series describe the same two parents. Count them once. Exclude separate size fractions and the station average.
 
 Run `python variation.py` to verify [variation.csv](variation.csv), or add `--write` to regenerate. Each row lists IDs and values in matching order. Parent rows use sample IDs, area means use mission numbers. Singleton min and max identify the observation and a blank span indicates missing variation. Extra decimal places in means reflect arithmetic only.
+
+## FP-003 | Which minerals carry the elements?
+
+The [NASA guide](https://ntrs.nasa.gov/citations/20240011783), pp. 30-31, Table 3, summarizes X-ray diffraction on 118 soils across three regions. Its five groups account for 100.00, 97.66 and 97.16 wt% in highlands, high-Ti mare and low-Ti mare respectively. Glass alone accounts for 27.77, 35.38 and 32.98 wt%. Its elemental composition is unresolved here. Even a complete sum of group masses leaves elemental partitioning open.
+
+In [phases.csv](phases.csv), count each region and phase **once**. The group weight repeats for alternative ideal crystals. Element columns give grams per gram of the indicated pure formula, calculated from conventional atomic weights as atom count times atomic weight divided by formula mass. Zero means absent from that formula. Blanks mean unknown. These examples illustrate possible carriers, without estimating their proportions or bounding all substitutions. For example, the two olivine formulas assign different amounts of iron to the same group weight. No measured within-phase element fractions are assigned. The difference row preserves mass outside the five reported groups. Only individual formulas and the regional mass accounting close. FP-002 oxide totals cannot constrain these mixtures without matching material and analytical basis.
+
+The [10084 sheet](https://curator.jsc.nasa.gov/lunar/lsc/10084.pdf) p. 1 reports 52% agglutinates in a 90-1000 micrometer particle mode. The [12070 sheet](https://curator.jsc.nasa.gov/lunar/lsc/12070.pdf) p. 2 reports 33% and 22% glass in the 37-62.5 and 62.5-125 micrometer McKay modes. These particle categories and size cuts cannot substitute for regional bulk XRD weights. The [70050 sheet](https://curator.jsc.nasa.gov/lunar/lsc/70050.pdf) describes mixed residue. No compatible 70051 plant-split phase inventory was identified.
+
+## FP-005 | How much material passes each sieve?
+
+In the [guide](https://ntrs.nasa.gov/citations/20240011783) p. 36 Table 9 the mean median diameter is 118.8 micrometers for highlands, 67.2 for high-Ti mare and 65.1 for low-Ti mare. [Regional quartiles](quartiles.csv) average sample quantiles. They cannot reconstruct a pooled curve or identify a specific plant pot.
+
+[Graf, NASA RP-1265](https://ntrs.nasa.gov/citations/19930012474), PDF pp. 11-13, 19, 49, 313-314, supplies methods and four selected records. [Printed sieve data](sieves.csv) retain the source order. [Common bins](common-sieves.csv) use only exact shared cuts, descending from 10000 to 1 micrometer. Each listed bin sums mass retained at that cut and intervening screens below the previous cut. No interpolation. Listed finer mass sums subsequent rows. Passing mass adds the residual to 100%, following Graf's assumed 1% below 1 micrometer with printed rounding absorbed into that tail. The three ordered totals are within 0.02 percentage points of 99%. The tail is a convention, not an independent measurement.
+
+| Split | Listed total wt% | Passing 20 micrometers with tail, wt% |
+|---|---|---|
+| 12070,166 | 98.99 | 21.40 |
+| 64501,4 | 99.02 | 17.61 |
+| 64501,6 | 99.00 | 22.56 |
+
+The two highland splits straddle the Apollo 12 value. King and McKay used different methods, including a volume-to-weight assumption for fine particles in the McKay procedure. Keep both records separate. They cannot establish a terrain ranking. The 10084,79 table ends in 10, 70, 10 micrometers. Its 0.99 point residual is left unassigned and passing values are suppressed. Do not silently correct the scan. No 70051 match was found in the catalog text search. Neither Apollo 11 nor Apollo 12 record matches an OSD-476 listed split.
+
+Run `python physical.py` here to check all four tables, or add `--write` to rebuild. Inputs are manual transcriptions checked against the pinned NASA publications. The source lock includes Graf for local verification. Only numerical observations and our calculations are deposited. Original source terms remain with the linked publications.

@@ -68,5 +68,10 @@
     "url": "https://curator.jsc.nasa.gov/lunar/lsc/70009.pdf",
     "bytes": 4496384,
     "sha256": "43e2150def3b77e6c0317c653c4c83bf67b8c6b08a17d739ab1e785c95f6c55a"
+  },
+  "graf": {
+    "url": "https://ntrs.nasa.gov/api/citations/19930012474/downloads/19930012474.pdf",
+    "bytes": 19541607,
+    "sha256": "ee416135376aa8cdff212e89233853b43f0a2a413db37e1b85729aefd2d788d4"
   }
 }
