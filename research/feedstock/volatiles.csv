@@ -1,0 +1,5 @@
+element,Apollo_mean,Apollo_plus_minus,A16_printed_first,A16_printed_last,A16_status,polar_model,form_context
+H,46,16,4,146,ordered,1000,heating mainly releases H2
+C,124,45,312,280,reversed_exclude,2700,heating releases CO and CO2
+N,81,37,4,209,ordered,1800,heating releases N2
+S,715,216,470,640,ordered,,primary minerals

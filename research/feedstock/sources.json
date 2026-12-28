@@ -83,5 +83,15 @@
     "url": "https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter09.pdf",
     "bytes": 7903359,
     "sha256": "668e816162f5264937f29b104ed23773476cdadfe2bbc315b75e93ca44a2afd2"
+  },
+  "ch8": {
+    "url": "https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter08.pdf",
+    "bytes": 3436199,
+    "sha256": "8f4a9ab4cd6cedd8cbbd49776d4cc96bf3b22a3d3606cfdc4ab717e5fccf9af8"
+  },
+  "vol": {
+    "url": "https://ntrs.nasa.gov/api/citations/20130012694/downloads/20130012694.pdf",
+    "bytes": 688838,
+    "sha256": "0e4e9162ba080cdfcc15e945f7bb4b3196d6ea3e3535c1adcfd59bc88655559c"
   }
 }

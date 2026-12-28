@@ -1,0 +1,10 @@
+source,property,depth_cm,estimate,plus_minus,unit,basis,missing_endpoint
+ch9 Table 9.2,elongation,,1.35,,ratio,particle average,wet pore connectivity
+ch9 Table 9.2,aspect ratio,,0.55,,ratio,particle average,wet pore connectivity
+ch9 Table 9.2,roundness silhouette,,0.21,,ratio,subangular,root abrasion
+ch9 Table 9.2,roundness direct light,,0.22,,ratio,angular,root abrasion
+ch9 Table 9.5,total porosity,0-15,52,2,percent,in situ estimate,connected air or water volume
+ch9 Table 9.5,total porosity,0-30,49,2,percent,in situ estimate,connected air or water volume
+ch9 Table 9.5,total porosity,30-60,44,2,percent,in situ estimate,connected air or water volume
+ch9 Table 9.5,total porosity,0-60,46,2,percent,in situ estimate,connected air or water volume
+ch9 p519 Fig 9.37,subgrade reaction,,8,,kPa/cm,average from bootprint loading,wet root penetration resistance

@@ -24,7 +24,7 @@ The collection map gives Lunar Sample Compendium PDF pages, counted from one. Th
 
 ## Verification
 
-Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 17 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
+Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 19 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
 
 NASA data remain at their originating repositories. Follow OSDR use and citation terms and the individual records' credits. No original PDFs or study archive are redistributed. OpenAI Codex assisted with source retrieval, comparison, code and documentation. The result is an evidence inventory, pending human scientific review.
 
@@ -103,3 +103,21 @@ For an illustrative 10 L volume retaining typical upper 15 cm intercrater packin
 Core ranges aggregate samples by mission and sampler. Their blank depths mean the summary does not pair a depth with each endpoint. [Figure 9.13, p. 491](https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter09.pdf#page=17) identifies the unusually dense Apollo 17 station 4 double core (74001 and 74002) with pyroclastic deposits. Do not attribute the mission maximum to 70051. Recovery can change packing and depth correspondence (pp. 488-492). None of these rows measures a sieved, watered or amended plant bed.
 
 Run `python context.py` to check coverage, split exclusions and mass conversions. Use `--write` to rebuild bed-mass.csv. The two Lunar Sourcebook chapters are linked and hash-locked for verification. The NASA abstract supplies method context only. No publication files are redistributed.
+
+## FP-008 | Can roots reach the pore space?
+
+[Physical evidence](root-access.csv) supports a total pore-volume calculation only. At the estimated upper 15 cm packing, 10 L contains 5.0-5.4 L of combined internal and between-grain voids. At 30-60 cm the corresponding range is 4.2-4.6 L. Multiply volume by the porosity percentage divided by 100. The reported spreads are carried through as given. Internal voids may be disconnected. These volumes cannot be assigned to roots, irrigation storage or aeration.
+
+- [NASA guide section 2.6](https://ntrs.nasa.gov/citations/20240011783) describes glass beads through irregular agglutinates and the change from microscopy to dynamic imaging. [Wilkerson et al.](https://doi.org/10.1016/j.icarus.2024.115963) addresses particle shape measurement. Keep the two optical roundness methods distinct.
+- [Lunar Sourcebook](https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter09.pdf) Tables 9.2 and 9.5 supply shape averages and in situ porosity. Page 519 gives mean subgrade reaction of 8 kPa per cm of settlement from bootprints. This is a load and geometry dependent stiffness proxy. It cannot give root-tip resistance.
+- The cited measurements lack a hydrated packing curve, connected pore-throat distribution, water retention versus suction and a matched root penetration test. The [OSD-476 paper](https://doi.org/10.1038/s42003-022-03334-8) documents plant growth, but no sample key links these geotechnical observations to individual plants. No accessible fraction can be estimated from this join.
+
+## FP-009 | How much H, C, N and S was reported?
+
+[RESOLVE Table 1](https://ntrs.nasa.gov/citations/20130012694) reports Apollo averages of 46, 124, 81 and 715 mg/kg respectively. [The ledger](volatiles.csv) preserves published plus/minus values without interpreting them as confidence limits. All concentrations are elemental mg/kg, numerically identical to micrograms per gram. The polar column is an extrapolation based on assumed enrichment. Sulfur was explicitly omitted there because of mineral binding. Never apply those polar numbers to Apollo plant material.
+
+[Sourcebook Table A8.6](https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter08.pdf#page=117), pp. 473-474, groups soils with regolith breccias. [Mission summaries](srb.csv) preserve analysis counts and blank statistics. The table has no sulfur column. The Apollo 16 carbon interval printed as 312-280 in RESOLVE is unusable as ordered limits. The cited source gives 31-280 mg/kg across 58 analyses. Keep both records without silently repairing one or counting them as independent evidence.
+
+RESOLVE pp. 4-6 discuss gases evolved during heating. Gas products cannot identify the starting chemical forms uniquely. Terrestrial contamination complicates the water signal and one heating study could not distinguish CO from nitrogen gas. No contamination correction or quantitative speciation is justified here. Hydrogen cannot be booked as recoverable water, carbon as humus, nitrogen as nitrate or sulfur as soluble sulfate. The data provide no measured root-available fraction.
+
+Run `python access.py` to replay pore-volume arithmetic and check missing values, depth keys and Apollo 16 source differences. The two new PDFs are hash-locked for local review. The linked papers provide context only. Source publication rights remain with their holders.
