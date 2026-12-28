@@ -24,7 +24,7 @@ The collection map gives Lunar Sample Compendium PDF pages, counted from one. Th
 
 ## Verification
 
-Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 15 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
+Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 17 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
 
 NASA data remain at their originating repositories. Follow OSDR use and citation terms and the individual records' credits. No original PDFs or study archive are redistributed. OpenAI Codex assisted with source retrieval, comparison, code and documentation. The result is an evidence inventory, pending human scientific review.
 
@@ -85,3 +85,21 @@ In the [guide](https://ntrs.nasa.gov/citations/20240011783) p. 36 Table 9 the me
 The two highland splits straddle the Apollo 12 value. King and McKay used different methods, including a volume-to-weight assumption for fine particles in the McKay procedure. Keep both records separate. They cannot establish a terrain ranking. The 10084,79 table ends in 10, 70, 10 micrometers. Its 0.99 point residual is left unassigned and passing values are suppressed. Do not silently correct the scan. No 70051 match was found in the catalog text search. Neither Apollo 11 nor Apollo 12 record matches an OSD-476 listed split.
 
 Run `python physical.py` here to check all four tables, or add `--write` to rebuild. Inputs are manual transcriptions checked against the pinned NASA publications. The source lock includes Graf for local verification. Only numerical observations and our calculations are deposited. Original source terms remain with the linked publications.
+
+## FP-006 | Which iron measurements can follow the plants?
+
+[Metal and maturity records](maturity.csv) cover two of three OSD-476 parents and zero of twelve listed plant splits. [Lunar Sourcebook Table 7.13, p. 320](https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter07.pdf#page=36) gives 10084,853 and 12070,104. Their broadest reported metallic iron values are 0.81 and 0.64 equivalent wt%, respectively. The table has no 70051 row. Its 70251 is a different soil.
+
+- [Morris, NASA NTRS 19820038811](https://ntrs.nasa.gov/citations/19820038811) describes static magnetic and ferromagnetic resonance measurements. Metallic Fe columns a, b and c cover overlapping diameter ranges of 40-330, 40 to above 330, and approximately 20 to above 1000 angstroms. Never sum them. Their source contributions are modeled. These values cannot isolate metal formed locally from meteoritic or inherited metal.
+- The magnetic maturity index divides resonance intensity by iron expressed as FeO. Table 7.13 reports arbitrary units for soil below 250 micrometers. Keep the Compendium and Morris value of 78 for 10084 separate from Graf's 48 for 10084,79 (PDF p. 19). The records do not identify the cause of this discrepancy.
+- The particle modes from the Compendium sheets cited in FP-003 use different size windows. The 12070 sheet identifies glazed aggregates with the later agglutinate terminology. Retain reported modal percentages without assuming a mass basis or a matched Morris split. Neither this comparison nor the iron assays measure dissolution, root uptake or plant injury.
+
+## FP-007 | How much dry material fills a given volume?
+
+For an illustrative 10 L volume retaining typical upper 15 cm intercrater packing, the estimate is **14.5-15.5 kg**. At the 30-60 cm reference density it is **16.9-17.9 kg**. A repacked bed has unknown bulk density. For that case, use the dry mass per occupied volume at the actual packing state before assigning a mass.
+
+[Table 9.4, p. 484](https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter09.pdf#page=10) supplies the four depth intervals and six returned-core ranges in [bed-mass.csv](bed-mass.csv). Multiply bulk density in g/cm3 by liters and 1000 cm3/L, then divide by 1000 g/kg. Bulk volume includes pores. Grain density would omit that space. The 1 L and 10 L examples are scaling choices. The overlapping depth averages are alternatives, never additive layers or confidence intervals.
+
+Core ranges aggregate samples by mission and sampler. Their blank depths mean the summary does not pair a depth with each endpoint. [Figure 9.13, p. 491](https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter09.pdf#page=17) identifies the unusually dense Apollo 17 station 4 double core (74001 and 74002) with pyroclastic deposits. Do not attribute the mission maximum to 70051. Recovery can change packing and depth correspondence (pp. 488-492). None of these rows measures a sieved, watered or amended plant bed.
+
+Run `python context.py` to check coverage, split exclusions and mass conversions. Use `--write` to rebuild bed-mass.csv. The two Lunar Sourcebook chapters are linked and hash-locked for verification. The NASA abstract supplies method context only. No publication files are redistributed.

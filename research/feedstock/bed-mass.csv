@@ -1,0 +1,21 @@
+source_group,depth_cm,packing,low_g_cm3,high_g_cm3,volume_L,low_kg,high_kg
+intercrater,0-15,in situ estimate,1.45,1.55,1,1.45,1.55
+intercrater,0-15,in situ estimate,1.45,1.55,10,14.50,15.50
+intercrater,0-30,in situ estimate,1.53,1.63,1,1.53,1.63
+intercrater,0-30,in situ estimate,1.53,1.63,10,15.30,16.30
+intercrater,30-60,in situ estimate,1.69,1.79,1,1.69,1.79
+intercrater,30-60,in situ estimate,1.69,1.79,10,16.90,17.90
+intercrater,0-60,in situ estimate,1.61,1.71,1,1.61,1.71
+intercrater,0-60,in situ estimate,1.61,1.71,10,16.10,17.10
+Apollo 15 core tubes,,returned core estimate,1.36,1.85,1,1.36,1.85
+Apollo 15 core tubes,,returned core estimate,1.36,1.85,10,13.60,18.50
+Apollo 15 drill cores,,returned core estimate,1.62,1.93,1,1.62,1.93
+Apollo 15 drill cores,,returned core estimate,1.62,1.93,10,16.20,19.30
+Apollo 16 core tubes,,returned core estimate,1.40,1.80,1,1.40,1.80
+Apollo 16 core tubes,,returned core estimate,1.40,1.80,10,14.00,18.00
+Apollo 16 drill cores,,returned core estimate,1.47,1.75,1,1.47,1.75
+Apollo 16 drill cores,,returned core estimate,1.47,1.75,10,14.70,17.50
+Apollo 17 core tubes,,returned core estimate,1.57,2.29,1,1.57,2.29
+Apollo 17 core tubes,,returned core estimate,1.57,2.29,10,15.70,22.90
+Apollo 17 drill core,,returned core estimate,1.74,1.99,1,1.74,1.99
+Apollo 17 drill core,,returned core estimate,1.74,1.99,10,17.40,19.90

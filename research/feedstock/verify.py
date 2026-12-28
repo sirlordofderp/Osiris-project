@@ -61,4 +61,4 @@ if __name__=='__main__':
     path=D/'allocations.csv'
     if a.write: path.write_bytes(result.encode())
     assert path.read_text()==result
-    print('PASS: 15 source hashes, 11 materials, 12 splits, 20 ISA rows')
+    print('PASS: 17 source hashes, 11 materials, 12 splits, 20 ISA rows')
