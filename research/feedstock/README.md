@@ -24,7 +24,7 @@ The collection map gives Lunar Sample Compendium PDF pages, counted from one. Th
 
 ## Verification
 
-Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 27 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
+Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 28 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
 
 NASA data remain at their originating repositories. Follow OSDR use and citation terms and the individual records' credits. No original PDFs or study archive are redistributed. OpenAI Codex assisted with source retrieval, comparison, code and documentation. The result is an evidence inventory, pending human scientific review.
 
@@ -140,3 +140,35 @@ Run `python access.py` to replay pore-volume arithmetic and check missing values
 [Post-growth means](extractable.csv) use the four matched soils per represented treatment, with 5% vermicompost by volume. For example, extractable P averaged 83.94 mg/kg in LMS and 23.18 in OPR. The remaining extractable pool integrates starting material, amendments and growth history. A larger residual cannot establish greater uptake or better performance. Comparing S6 digestion against S9 extraction as a ratio would mix experiments and methods. Below quantification does not mean zero or establish safety.
 
 Run `python pots.py PATH_TO_CACHE` after verification, with openpyxl installed. Use `--write` to regenerate. All 216 elemental values are compared to the original S9 workbook by lab ID and submitter ID within six-place display rounding. See [source lock](sources.json) for eight OSD-750 downloads including the dictionary, ISA archive and three PDFs. Derived keys and summaries are published here. Source files remain at NASA under their original terms.
+
+## FP-011 | What can the trace assays resolve?
+
+[Sensitivity ledger](sensitivity.csv) covers both lunar columns in [NASA 19790019931](https://ntrs.nasa.gov/citations/19790019931), printed p. 54 Table 4, plus selected checks. Of 38 trace cells, 35 report values and three show dashes. For instance, U has a dash for 10084 and 1.6 ppm for 12070. As, Cd and Pb are absent from the trace panel. The less-than entries in the adjacent Mars columns cannot supply lunar detection limits.
+
+The [10084 Compendium](https://curator.jsc.nasa.gov/lunar/lsc/10084.pdf) p. 5 Table 1b lists two Cd observations, 0.06 and 0.3 ppb, in distinct analytical columns. Treat ppm by mass as mg/kg and divide ppb by 1000. Retain the method differences and unknown split linkage. Neither value defines a detection limit.
+
+The [OSD-750](https://doi.org/10.26030/w56j-2d69) supplementary Table S6 and Table 1 add ten analyte-by-table statements below quantification (BQL). Those statements describe soil digestion and dry tuber measurements respectively. Blank LOD and LOQ fields mean no numeric detection or quantification threshold in the cited table. Do not replace a blank, dash or BQL with zero. These observations cannot establish food safety.
+
+## FP-012 | Which pH was measured?
+
+[Hydration matrix](hydration.csv) separates the following observations.
+
+- [OSD-476](https://doi.org/10.26030/z80v-wn96) ISA growth protocol records initial wetting resistance in Apollo 11 and 12 materials. The pH 5.7 describes the nutrient solution. No pH or conductivity of dry regolith, matched pore solution or mineral release rate follows from it.
+- OSD-750 S6 reports one starting batch and one pooled endpoint per formulation. The table does not establish the S9 suspension method for S6. Its nitric-acid digestion provides no water-release rate.
+- Experiment 2 S9 reports a 1:1 weight-to-volume suspension in deionized water for pH and electrical conductivity. Each available baseline is one batch. Post-growth values are arithmetic means of four pots, including arithmetic means of reported pH readings. For LMS-1E with 5% vermicompost, pH was 7.61 before growth and averaged 6.455 afterward. Conductivity was 0.4258 and 0.93865 dS/m respectively. This descriptive comparison cannot isolate weathering, plant activity or amendments. Mehlich-3 is a separate extraction. Counts of zero indicate missing records.
+
+## FP-013 | Which simulant comparisons survive the identity check?
+
+[Domain matrix](fidelity.csv) places study product names beside [NASA guide](https://ntrs.nasa.gov/citations/20240011783) reference rows. Oxides are reference wt% from Table 7, modal notes are selected entries from Table 5, and quartiles compare Tables 9 and 10. All numeric guide columns belong to the named guide reference. No manufacturer lot could be matched to the study inputs in the reviewed records.
+
+- JSC-1A and OPRH4W30 match by product name. Both receive 88 in Table 8 for chemistry, yet their median size differences from their respective regional references are +64.0 and -71.9 micrometers. The guide attributes both size measurements to Clark at JSC ARES using laser diffraction. Regional references aggregate historical sieve data. These differences combine material and method effects. [ARES](https://ares.jsc.nasa.gov/projects/simulants/jsc-1-1a.html) also distinguishes JSC-1 from the later replication.
+- LHS-1 and LMS-1 are contextual comparisons only for the E products. The guide warns that APL potassium oxide entries printed as zero could reflect unavailable or undetectable measurements. NA preserves that ambiguity. No NU-LHT-2M or 4M row substitutes for NUW-LHT-5M.
+- OPRH4W30's three modal entries sum to 130%. Their categories cannot be treated as an exclusive mass partition. FeO reporting alone leaves iron redox unresolved. The hydration column refers to the study's amended material. No single fidelity score is assigned.
+
+## FP-014 | What is known at the start?
+
+[Initial state](initial-state.json) contains four OSD-476 protocol cases and five OSD-750 experiment 2 simulant formulations. Each case gives its material, scope, laboratory ID when available, nullable lot, source keys and values. Top-level units define the value fields. Source keys resolve to URLs, byte counts and SHA-256 hashes. A null means unknown or inapplicable. The ADK terrestrial comparator remains in the hydration table.
+
+For Apollo 11 material 10084 the well protocol specifies 900 mg and the solution pH. The parent assay cannot populate a well's mineral totals. For LMS-1E, pre-growth S9 lab 15 supplies pH, conductivity, as-received moisture and nine extraction values. The lab ID identifies the tested sample only. NUW has no S9 starting analysis. No post-growth record is substituted.
+
+Run `python baseline.py PATH_TO_CACHE` after the earlier checks with openpyxl installed. Add `--write` to regenerate these four files. Validation includes 72 S9 workbook comparisons, protocol identity, unit keys, missingness, the 95/5 nominal volume recipe and the independent 10084 oxide sum plus residual. The latter reconciles to 1000 g/kg by accounting identity. No case has a complete dry elemental mass balance. Manual PDF entries are transcriptions from the named tables. The added NASA report is hash-locked for local verification. Publication rights remain with the source holders.

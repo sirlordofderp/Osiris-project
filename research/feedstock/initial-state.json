@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "units": {
+    "input_pH": "pH",
+    "suspension_pH": "pH",
+    "EC": "dS/m",
+    "moisture": "percent as received",
+    "portion": "mg",
+    "vermicompost": "percent v/v",
+    "native_dry_pH": "pH",
+    "release": "mg/kg",
+    "dry_bulk_density": "g/cm3",
+    "elemental_total": "mg/kg",
+    "iron_redox_ratio": "ratio",
+    "mehlich3_al": "mg/kg substrate",
+    "mehlich3_ca": "mg/kg substrate",
+    "mehlich3_cu": "mg/kg substrate",
+    "mehlich3_fe": "mg/kg substrate",
+    "mehlich3_k": "mg/kg substrate",
+    "mehlich3_mg": "mg/kg substrate",
+    "mehlich3_mn": "mg/kg substrate",
+    "mehlich3_p": "mg/kg substrate",
+    "mehlich3_zn": "mg/kg substrate"
+  },
+  "sources": {
+    "OSD-750_metadata_OSD-750-ISA.zip": {
+      "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_metadata_OSD-750-ISA.zip",
+      "bytes": 338720,
+      "sha256": "ac244abb394380250ed0183c9917089fe36a9e621861ea874fb457e9ff308955"
+    },
+    "OSD-750_sup_Data_S9.xlsx": {
+      "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Data_S9.xlsx",
+      "bytes": 16006,
+      "sha256": "c5d43dde754206962e3c4954564bb51a9ae588ae567f72794857f1f0af0370ac"
+    },
+    "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv": {
+      "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+      "bytes": 13711,
+      "sha256": "6856e9e83bcb46658d9d6b16f9a075f5122577fb0772fbc82ac4c8c9ad6894c3"
+    },
+    "OSD-750_sup_soil-characterization_DataDictionary.csv": {
+      "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_soil-characterization_DataDictionary.csv",
+      "bytes": 14889,
+      "sha256": "0cff386485235baef2741595f4a75f237da4862b6e02b65f8b626369b2a68662"
+    },
+    "isa": {
+      "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=OSD-476_metadata_OSD-476-ISA.zip",
+      "bytes": 131800,
+      "sha256": "bd9d7a08e302db31ee3363b99e2a8c84fe780a8355ccc5ddb6a0f01ebe01cdf4"
+    }
+  },
+  "cases": [
+    {
+      "id": "476/10084",
+      "material": "10084",
+      "scope": "growth well protocol",
+      "kind": "Apollo",
+      "lot": null,
+      "sources": [
+        "isa"
+      ],
+      "lab_id": null,
+      "values": {
+        "input_pH": 5.7,
+        "suspension_pH": null,
+        "EC": null,
+        "moisture": null,
+        "portion": 900,
+        "vermicompost": null,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": null,
+        "mehlich3_ca": null,
+        "mehlich3_cu": null,
+        "mehlich3_fe": null,
+        "mehlich3_k": null,
+        "mehlich3_mg": null,
+        "mehlich3_mn": null,
+        "mehlich3_p": null,
+        "mehlich3_zn": null
+      }
+    },
+    {
+      "id": "476/12070",
+      "material": "12070",
+      "scope": "growth well protocol",
+      "kind": "Apollo",
+      "lot": null,
+      "sources": [
+        "isa"
+      ],
+      "lab_id": null,
+      "values": {
+        "input_pH": 5.7,
+        "suspension_pH": null,
+        "EC": null,
+        "moisture": null,
+        "portion": 900,
+        "vermicompost": null,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": null,
+        "mehlich3_ca": null,
+        "mehlich3_cu": null,
+        "mehlich3_fe": null,
+        "mehlich3_k": null,
+        "mehlich3_mg": null,
+        "mehlich3_mn": null,
+        "mehlich3_p": null,
+        "mehlich3_zn": null
+      }
+    },
+    {
+      "id": "476/70051",
+      "material": "70051",
+      "scope": "growth well protocol",
+      "kind": "Apollo",
+      "lot": null,
+      "sources": [
+        "isa"
+      ],
+      "lab_id": null,
+      "values": {
+        "input_pH": 5.7,
+        "suspension_pH": null,
+        "EC": null,
+        "moisture": null,
+        "portion": 900,
+        "vermicompost": null,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": null,
+        "mehlich3_ca": null,
+        "mehlich3_cu": null,
+        "mehlich3_fe": null,
+        "mehlich3_k": null,
+        "mehlich3_mg": null,
+        "mehlich3_mn": null,
+        "mehlich3_p": null,
+        "mehlich3_zn": null
+      }
+    },
+    {
+      "id": "476/JSC-1A",
+      "material": "JSC-1A",
+      "scope": "growth well protocol",
+      "kind": "simulant",
+      "lot": null,
+      "sources": [
+        "isa"
+      ],
+      "lab_id": null,
+      "values": {
+        "input_pH": 5.7,
+        "suspension_pH": null,
+        "EC": null,
+        "moisture": null,
+        "portion": 900,
+        "vermicompost": null,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": null,
+        "mehlich3_ca": null,
+        "mehlich3_cu": null,
+        "mehlich3_fe": null,
+        "mehlich3_k": null,
+        "mehlich3_mg": null,
+        "mehlich3_mn": null,
+        "mehlich3_p": null,
+        "mehlich3_zn": null
+      }
+    },
+    {
+      "id": "750/EXP2/JSC",
+      "material": "JSC-1A",
+      "scope": "pre-growth formulation",
+      "kind": "amended simulant",
+      "lot": null,
+      "sources": [
+        "OSD-750_metadata_OSD-750-ISA.zip",
+        "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+        "OSD-750_sup_Data_S9.xlsx",
+        "OSD-750_sup_soil-characterization_DataDictionary.csv"
+      ],
+      "lab_id": "5",
+      "values": {
+        "input_pH": null,
+        "suspension_pH": 7.5,
+        "EC": 0.5381,
+        "moisture": 11.033275,
+        "portion": null,
+        "vermicompost": 5,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": 1120.386509,
+        "mehlich3_ca": 1968.106229,
+        "mehlich3_cu": 2.320098,
+        "mehlich3_fe": 1433.93122,
+        "mehlich3_k": 235.324254,
+        "mehlich3_mg": 593.834679,
+        "mehlich3_mn": 39.33119,
+        "mehlich3_p": 27.067813,
+        "mehlich3_zn": 2.54106
+      }
+    },
+    {
+      "id": "750/EXP2/LHS",
+      "material": "LHS-1E",
+      "scope": "pre-growth formulation",
+      "kind": "amended simulant",
+      "lot": null,
+      "sources": [
+        "OSD-750_metadata_OSD-750-ISA.zip",
+        "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+        "OSD-750_sup_Data_S9.xlsx",
+        "OSD-750_sup_soil-characterization_DataDictionary.csv"
+      ],
+      "lab_id": "10",
+      "values": {
+        "input_pH": null,
+        "suspension_pH": 7.39,
+        "EC": 0.6121,
+        "moisture": 13.490623,
+        "portion": null,
+        "vermicompost": 5,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": 867.068361,
+        "mehlich3_ca": 2052.818391,
+        "mehlich3_cu": 1.361887,
+        "mehlich3_fe": 440.116636,
+        "mehlich3_k": 92.83533,
+        "mehlich3_mg": 209.957653,
+        "mehlich3_mn": 12.483969,
+        "mehlich3_p": 24.740956,
+        "mehlich3_zn": 1.248397
+      }
+    },
+    {
+      "id": "750/EXP2/LMS",
+      "material": "LMS-1E",
+      "scope": "pre-growth formulation",
+      "kind": "amended simulant",
+      "lot": null,
+      "sources": [
+        "OSD-750_metadata_OSD-750-ISA.zip",
+        "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+        "OSD-750_sup_Data_S9.xlsx",
+        "OSD-750_sup_soil-characterization_DataDictionary.csv"
+      ],
+      "lab_id": "15",
+      "values": {
+        "input_pH": null,
+        "suspension_pH": 7.61,
+        "EC": 0.4258,
+        "moisture": 1.001001,
+        "portion": null,
+        "vermicompost": 5,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": 810.620969,
+        "mehlich3_ca": 1621.744431,
+        "mehlich3_cu": 2.512463,
+        "mehlich3_fe": 1104.076614,
+        "mehlich3_k": 152.556736,
+        "mehlich3_mg": 466.91607,
+        "mehlich3_mn": 30.652045,
+        "mehlich3_p": 39.596412,
+        "mehlich3_zn": 1.808973
+      }
+    },
+    {
+      "id": "750/EXP2/OPR",
+      "material": "OPRH4W30",
+      "scope": "pre-growth formulation",
+      "kind": "amended simulant",
+      "lot": null,
+      "sources": [
+        "OSD-750_metadata_OSD-750-ISA.zip",
+        "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+        "OSD-750_sup_Data_S9.xlsx",
+        "OSD-750_sup_soil-characterization_DataDictionary.csv"
+      ],
+      "lab_id": "20",
+      "values": {
+        "input_pH": null,
+        "suspension_pH": 7.72,
+        "EC": 0.6015,
+        "moisture": 10.993533,
+        "portion": null,
+        "vermicompost": 5,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": 1146.563198,
+        "mehlich3_ca": 5848.360259,
+        "mehlich3_cu": 2.330864,
+        "mehlich3_fe": 3059.75873,
+        "mehlich3_k": 58.604586,
+        "mehlich3_mg": 236.749206,
+        "mehlich3_mn": 48.726161,
+        "mehlich3_p": 15.317108,
+        "mehlich3_zn": 8.768489
+      }
+    },
+    {
+      "id": "750/EXP2/NUW",
+      "material": "NUW-LHT-5M",
+      "scope": "pre-growth formulation",
+      "kind": "amended simulant",
+      "lot": null,
+      "sources": [
+        "OSD-750_metadata_OSD-750-ISA.zip",
+        "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+        "OSD-750_sup_Data_S9.xlsx",
+        "OSD-750_sup_soil-characterization_DataDictionary.csv"
+      ],
+      "lab_id": null,
+      "values": {
+        "input_pH": null,
+        "suspension_pH": null,
+        "EC": null,
+        "moisture": null,
+        "portion": null,
+        "vermicompost": 5,
+        "native_dry_pH": null,
+        "release": null,
+        "dry_bulk_density": null,
+        "elemental_total": null,
+        "iron_redox_ratio": null,
+        "mehlich3_al": null,
+        "mehlich3_ca": null,
+        "mehlich3_cu": null,
+        "mehlich3_fe": null,
+        "mehlich3_k": null,
+        "mehlich3_mg": null,
+        "mehlich3_mn": null,
+        "mehlich3_p": null,
+        "mehlich3_zn": null
+      }
+    }
+  ],
+  "mass_closure": "unknown: no matched complete dry elemental inventory"
+}

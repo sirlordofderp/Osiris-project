@@ -1,0 +1,6 @@
+code,product,guide_reference,identity,terrain,SiO2,TiO2,Al2O3,FeO,MgO,CaO,Na2O,K2O,modal_note_wt_pct,PSD_source,Q25_um,Q50_um,Q75_um,Q50_minus_region_um,lot_match,redox,hydration
+JSC,JSC-1A,JSC-1A,name only,Low-Ti Mare,46.8,1.8,16.4,11.4,8.7,10.0,3.2,0.8,26.67 glass,Clark 2021,54.5,129.1,260.6,64.0,unknown,unknown,S9 suspension
+LHS,LHS-1E,LHS-1,different product,Highlands,50.2,2.5,23.9,3.2,1.9,15.4,3.0,NA,24.7 glass,SDL 2022 + APL 2021,38.6,85.3,165.2,-33.5,unknown,unknown,S9 suspension
+LMS,LMS-1E,LMS-1,different product,Low-Ti Mare,46.9,4.5,24.2,3.2,2.4,15.2,2.8,NA,32 glass,SDL 2022 + APL 2021,56.2,113.3,247.1,48.2,unknown,unknown,S9 suspension
+OPR,OPRH4W30,OPRH4W30,name only,Highlands,48.1,0.2,30.3,1.7,1.1,15.2,2.3,0.1,30 agglutinates + 90 anorthosite + 10 basalt,Clark 2021,21.5,46.9,128.4,-71.9,unknown,unknown,S9 suspension
+NUW,NUW-LHT-5M,,no exact reference,,,,,,,,,,,,,,,,unknown,unknown,unknown

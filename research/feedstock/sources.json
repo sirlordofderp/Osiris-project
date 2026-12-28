@@ -133,5 +133,10 @@
     "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_PlantGrowth_Goyer2026_TableS7_TRANSFORMED.csv",
     "bytes": 1664,
     "sha256": "3f6e6c3a25cda54e6b73753f98e6fd5e7010665f9cd752033761c6f711d43dc0"
+  },
+  "trace": {
+    "url": "https://ntrs.nasa.gov/api/citations/19790019931/downloads/19790019931.pdf",
+    "bytes": 2933920,
+    "sha256": "d46e089ae4c27f05c9f5c915f122ff1322daba0a0e3731eb3b02e14569f2c70a"
   }
 }

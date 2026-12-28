@@ -1,0 +1,23 @@
+source,material,stage,context,n_records,input_pH,substrate_pH,EC_dS_m,release_proxy
+476 ISA,10084,growth,initial resistance,,5.7,,,unmeasured
+476 ISA,12070,growth,initial resistance,,5.7,,,unmeasured
+476 ISA,70051,growth,wetted,,5.7,,,unmeasured
+476 ISA,JSC-1A,growth,wetted,,5.7,,,unmeasured
+750 S6,100% LMS-1E,pre,batch,1,,7.9,0.73,digestion only
+750 S6,85% LMS-1E,pre,batch,1,,7.37,1.24,digestion only
+750 S6,70% LMS-1E,pre,batch,1,,7.06,2.03,digestion only
+750 S6,100% LMS-1E,post,pooled,1,,6.39,0.92,digestion only
+750 S6,85% LMS-1E,post,pooled,1,,5.22,2.91,digestion only
+750 S6,70% LMS-1E,post,pooled,1,,5.18,2.55,digestion only
+750 S9,ADK,pre-growth,1:1 DI suspension,0,,,,missing
+750 S9,ADK,post-growth,1:1 DI suspension,4,,6.375,0.505475,Mehlich-3 only
+750 S9,JSC,pre-growth,1:1 DI suspension,1,,7.5,0.5381,Mehlich-3 only
+750 S9,JSC,post-growth,1:1 DI suspension,4,,6.6925,0.8532,Mehlich-3 only
+750 S9,LHS,pre-growth,1:1 DI suspension,1,,7.39,0.6121,Mehlich-3 only
+750 S9,LHS,post-growth,1:1 DI suspension,4,,6.5225,0.7378,Mehlich-3 only
+750 S9,LMS,pre-growth,1:1 DI suspension,1,,7.61,0.4258,Mehlich-3 only
+750 S9,LMS,post-growth,1:1 DI suspension,4,,6.455,0.93865,Mehlich-3 only
+750 S9,OPR,pre-growth,1:1 DI suspension,1,,7.72,0.6015,Mehlich-3 only
+750 S9,OPR,post-growth,1:1 DI suspension,4,,7.5325,0.9465,Mehlich-3 only
+750 S9,NUW,pre-growth,1:1 DI suspension,0,,,,missing
+750 S9,NUW,post-growth,1:1 DI suspension,0,,,,missing
