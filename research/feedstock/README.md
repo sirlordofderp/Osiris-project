@@ -42,3 +42,22 @@ The workshop table adds MnO and Cr₂O₃. Seven of nine soil sums exceed 100% e
 2. One wt% represents 10 g/kg. For oxide EₐOᵦ multiply this mass by aM(E)/(aM(E)+bM(O)). Fixed conventional molar masses are explicit in the script. Oxygen is a formal balance component, not evidence of free oxygen or measured redox state. FeO for 10084 corresponds to 122.815 g Fe-equivalent/kg nominally. This cannot be assigned to the four allocations or interpreted as extractable Fe.
 3. Conditional limits vary each printed wt% by half its last displayed place independently. These are sensitivity bounds for the listed equivalents only, not confidence intervals or physical stock guarantees. Nominal equivalents sum exactly before output rounding. Lower and upper displays round outward. Gap equals 1000 minus listed oxide g/kg, with low and high limits reversed on subtraction. The printed sum is compared separately in percentage points. Never add the gap to plant nutrition or sum regional and sample evidence.
 4. Run `python inventory.py` here to regenerate in memory and check both outputs. Checks cover all 12 nominal sums, 114 oxide inputs, 126 element rows including oxygen equivalents, display precision, sample IDs and exact stoichiometric closure. Use `--write` only to regenerate files. Unreported elemental stocks, analytical errors, bioavailability and crop effects remain unknown.
+
+## FP-004 | How much variation does a landing-area average hide?
+
+Keep the sample ID when selecting a feedstock. For example, the Apollo 12 mean of 16.3 wt% FeO describes neither parent. The two samples differ in collection location and depth context, so these data cannot isolate a depth effect.
+
+| Apollo area | Distinct workshop parents | FeO wt% | Observed span in percentage points |
+|---|---|---|---|
+| 11 | 10084 | 15.8 | unknown |
+| 12 | 12001, 12033 | 17.2, 15.4 | 1.8 |
+| 14 | 14163 | 10.5 | unknown |
+| 15 | 15221, 15271 | 11.3, 12.8 | 1.5 |
+| 16 | 64501, 67461 | 4.2, 4.2 | 0 at printed precision |
+| 17 | 70009 | 17.1 | unknown |
+
+Across six landing areas, equal-parent arithmetic means range from 4.2 to 17.1 wt% FeO. Apollo 17 is represented by a drill section with an unresolved interval. The comparison cannot estimate population variance, rank terrain uniformity or supply an assay for 70051. Within each area, the pairs represent different collection contexts [documented here](materials.csv). No repeated sampling of a single homogeneous plot is established. No regional averages, allocation counts or repeated assays enter the six means. FP-002 closure warnings apply throughout.
+
+**Source check.** Compare the [workshop](https://ntrs.nasa.gov/citations/19910016787) Table 1 against the Laul80 columns in NASA's [64501](https://curator.jsc.nasa.gov/lunar/lsc/64501.pdf) and [67461](https://curator.jsc.nasa.gov/lunar/lsc/67461.pdf) sheets, both PDF p. 4 Table 1. These are attributed assay values from compilations. The original lab records were not independently verified. All 18 shared entries agree within half a workshop display unit. The K2O span is 0.045 percentage points in the Compendium and 0.04 in the workshop. Both series describe the same two parents. Count them once. Exclude separate size fractions and the station average.
+
+Run `python variation.py` to verify [variation.csv](variation.csv), or add `--write` to regenerate. Each row lists IDs and values in matching order. Parent rows use sample IDs, area means use mission numbers. Singleton min and max identify the observation and a blank span indicates missing variation. Extra decimal places in means reflect arithmetic only.
