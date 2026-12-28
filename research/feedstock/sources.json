@@ -1,0 +1,72 @@
+{
+  "guide": {
+    "url": "https://ntrs.nasa.gov/api/citations/20240011783/downloads/Lunar_Regolith_Simulant_Users_Guide_Rev_A_28OCT.pdf",
+    "bytes": 5783538,
+    "sha256": "52e52b195ef25e26004c8bb06b9d88614c64dcf3d0a8f4a3a5c64b94d3cd9c16"
+  },
+  "assay": {
+    "url": "https://ntrs.nasa.gov/api/citations/19910016787/downloads/19910016787.pdf",
+    "bytes": 3098219,
+    "sha256": "e5fc1a44eb382f47e065a378dda651a12d35168e6c2a707c34b10f4bb05809a5"
+  },
+  "isa": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=OSD-476_metadata_OSD-476-ISA.zip",
+    "bytes": 131800,
+    "sha256": "bd9d7a08e302db31ee3363b99e2a8c84fe780a8355ccc5ddb6a0f01ebe01cdf4"
+  },
+  "10084": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/10084.pdf",
+    "bytes": 569750,
+    "sha256": "9c8dd23d09294199274daa520ad240c7078650bd058d5ba3c238b8ec0ef3ee85"
+  },
+  "12070": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/12070.pdf",
+    "bytes": 960998,
+    "sha256": "8ec167c205ca5eaadcaf9d67f3fc09e629e28b590c31f934a49385abe0f09d7b"
+  },
+  "70050": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/70050.pdf",
+    "bytes": 159903,
+    "sha256": "6537d24ae8d5154293659bbf5e0df3e323ebc180abbec11a1325c526cd501769"
+  },
+  "64501": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/64501.pdf",
+    "bytes": 424478,
+    "sha256": "cafb7ed3ba890e856ebaa382a2de7556a1fa2c3141100b1c0acccdbabaa4d2bf"
+  },
+  "12001": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/12001.pdf",
+    "bytes": 841487,
+    "sha256": "4581ad0e2950780ebaf38d595a68c46a057f213dc23eabe639ecd0318cd583d1"
+  },
+  "12033": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/12033.pdf",
+    "bytes": 1123541,
+    "sha256": "9c1a5d64b1622b634544a5188254486f0e686c6f88336f38104c7e23268443d6"
+  },
+  "14163": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/14163.pdf",
+    "bytes": 684095,
+    "sha256": "a4a1ec0b2e83136c8ffbe7d4b1ebd007ac295b00c7ec1a341d1857b299b50916"
+  },
+  "15221": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/15221.pdf",
+    "bytes": 522065,
+    "sha256": "142317e2c597b4eef93fc7caaee05a542a5b12740b2648d71dfbf434501b5f2f"
+  },
+  "15271": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/15271.pdf",
+    "bytes": 569069,
+    "sha256": "5fd4e2b29e089d4b8304bb6a5e64a816f5b8c4af62fc3b110f29884b5044debb"
+  },
+  "67461": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/67461.pdf",
+    "bytes": 406507,
+    "sha256": "047231eb893716b66287e8aa1204d650c80bb8d8f4c6821644b32da9b0ac4c23"
+  },
+  "70009": {
+    "url": "https://curator.jsc.nasa.gov/lunar/lsc/70009.pdf",
+    "bytes": 4496384,
+    "sha256": "43e2150def3b77e6c0317c653c4c83bf67b8c6b08a17d739ab1e785c95f6c55a"
+  }
+}
