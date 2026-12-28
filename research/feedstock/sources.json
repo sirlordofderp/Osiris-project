@@ -93,5 +93,45 @@
     "url": "https://ntrs.nasa.gov/api/citations/20130012694/downloads/20130012694.pdf",
     "bytes": 688838,
     "sha256": "0e4e9162ba080cdfcc15e945f7bb4b3196d6ea3e3535c1adcfd59bc88655559c"
+  },
+  "OSD-750_metadata_OSD-750-ISA.zip": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_metadata_OSD-750-ISA.zip",
+    "bytes": 338720,
+    "sha256": "ac244abb394380250ed0183c9917089fe36a9e621861ea874fb457e9ff308955"
+  },
+  "OSD-750_sup_Data_S9.xlsx": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Data_S9.xlsx",
+    "bytes": 16006,
+    "sha256": "c5d43dde754206962e3c4954564bb51a9ae588ae567f72794857f1f0af0370ac"
+  },
+  "OSD-750_sup_soil-characterization_DataDictionary.csv": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_soil-characterization_DataDictionary.csv",
+    "bytes": 14889,
+    "sha256": "0cff386485235baef2741595f4a75f237da4862b6e02b65f8b626369b2a68662"
+  },
+  "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+    "bytes": 13711,
+    "sha256": "6856e9e83bcb46658d9d6b16f9a075f5122577fb0772fbc82ac4c8c9ad6894c3"
+  },
+  "OSD-750_sup_Table_2.pdf": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Table_2.pdf",
+    "bytes": 69840,
+    "sha256": "92b2bae47457d08a5083b8e662651514064d9613c7d29ce1959fecf7e419416c"
+  },
+  "OSD-750_sup_Table_1.pdf": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Table_1.pdf",
+    "bytes": 46795,
+    "sha256": "6fc8cc771166dd7bfa8b31a420676ab3e76c037aa37514b467cac971ff01fff0"
+  },
+  "OSD-750_sup_Supplementary_Tables.pdf": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Supplementary_Tables.pdf",
+    "bytes": 290387,
+    "sha256": "8dc6ecaacc98442c98e74f6564805871f583fc97c26236aacf392bb24194b795"
+  },
+  "LSDS-165_PlantGrowth_Goyer2026_TableS7_TRANSFORMED.csv": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_PlantGrowth_Goyer2026_TableS7_TRANSFORMED.csv",
+    "bytes": 1664,
+    "sha256": "3f6e6c3a25cda54e6b73753f98e6fd5e7010665f9cd752033761c6f711d43dc0"
   }
 }

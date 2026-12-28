@@ -24,7 +24,7 @@ The collection map gives Lunar Sample Compendium PDF pages, counted from one. Th
 
 ## Verification
 
-Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 19 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
+Run `python verify.py PATH_TO_EMPTY_CACHE --download` from this directory with Python 3.11+ and a cache outside Git. Omit the flag for offline verification. The script checks the 27 source files, extracts allocations from the ISA protocol, counts treatment rows, and compares the result with the deposited CSV. Collection contexts and index values were manually reviewed against the cited sheets. The script verifies identity and structure, not the geological interpretation.
 
 NASA data remain at their originating repositories. Follow OSDR use and citation terms and the individual records' credits. No original PDFs or study archive are redistributed. OpenAI Codex assisted with source retrieval, comparison, code and documentation. The result is an evidence inventory, pending human scientific review.
 
@@ -121,3 +121,22 @@ Run `python context.py` to check coverage, split exclusions and mass conversions
 RESOLVE pp. 4-6 discuss gases evolved during heating. Gas products cannot identify the starting chemical forms uniquely. Terrestrial contamination complicates the water signal and one heating study could not distinguish CO from nitrogen gas. No contamination correction or quantitative speciation is justified here. Hydrogen cannot be booked as recoverable water, carbon as humus, nitrogen as nitrate or sulfur as soluble sulfate. The data provide no measured root-available fraction.
 
 Run `python access.py` to replay pore-volume arithmetic and check missing values, depth keys and Apollo 16 source differences. The two new PDFs are hash-locked for local review. The linked papers provide context only. Source publication rights remain with their holders.
+
+## FP-010 | Can the plant records separate inventory, extraction and uptake?
+
+**Twenty pots support a soil chemistry to harvest mass comparison. Zero have an individual tuber metal concentration linked through the published Table 1.** The [OSD-750 study](https://doi.org/10.26030/w56j-2d69) supplies a useful potato comparison in amended terrestrial materials. Its results cannot be assigned to Apollo soils.
+
+| Source | What the number measures | Valid linkage |
+|---|---|---|
+| FP-002 and FP-003 | Bulk oxide equivalents in g/kg and modal groups in wt% | Regional or parent context only. No pot key. |
+| [OSD-476](https://doi.org/10.26030/z80v-wn96) ISA | Arabidopsis treatments and molecular sample identifiers | No matched mineral availability or uptake assay in the inspected ISA. Shared JSC-1A naming does not identify a common pot or batch. |
+| OSD-750 experiment 1, supplementary PDF p. 6, Table S6 | Nitric acid digestion, Al Cr Cu Fe Ni Zn in mg/kg soil. As Cd Co Pb below quantification. | 100%, 85%, 70% LMS with varying compost. One starting batch per treatment and pooled post-growth material. No individual pot linkage. |
+| Experiment 2, Data S9 and soil dictionary | Mehlich-3 extraction, ICP-OES, Al Ca Cu Fe K Mg Mn P Zn in mg/kg soil. The worksheet does not explicitly specify a dry basis for these columns. | Four pre-growth batches and 20 individual post-growth pots. Table 2 reports grouped post-growth results. |
+| Experiment 2, Table S7 transformed | Tuber mass in grams. Dry basis unspecified in this file. | Harvest sample to ISA source to S9 post-growth pot. |
+| Experiment 2, Table 1 | Tuber ICP-OES, Al Cu Zn in mg/kg dry tissue, N=4 per reported group. As Cd Co Cr Ni Pb below quantification. | Treatment summaries only. No identity for individual tissue values. Concentration alone cannot give uptake mass. |
+
+[Pot links](pot-links.csv) retain all 30 harvests. Each Table S7 Sample Name identifies one ISA row. Its Source Name identifies the pot. ADK, JSC, LHS, LMS and OPR each have four matches among five harvests. NUW has none. Unmatched harvests remain in the index, including zero masses. S9's ADK baseline is n.d. and the other baseline rows have no pot key. Never replicate them as paired observations.
+
+[Post-growth means](extractable.csv) use the four matched soils per represented treatment, with 5% vermicompost by volume. For example, extractable P averaged 83.94 mg/kg in LMS and 23.18 in OPR. The remaining extractable pool integrates starting material, amendments and growth history. A larger residual cannot establish greater uptake or better performance. Comparing S6 digestion against S9 extraction as a ratio would mix experiments and methods. Below quantification does not mean zero or establish safety.
+
+Run `python pots.py PATH_TO_CACHE` after verification, with openpyxl installed. Use `--write` to regenerate. All 216 elemental values are compared to the original S9 workbook by lab ID and submitter ID within six-place display rounding. See [source lock](sources.json) for eight OSD-750 downloads including the dictionary, ISA archive and three PDFs. Derived keys and summaries are published here. Source files remain at NASA under their original terms.
