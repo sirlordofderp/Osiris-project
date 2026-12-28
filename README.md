@@ -5,6 +5,8 @@ Operation Osiris investigates how existing NASA Open Science Data Repository (OS
 
 This repository documents research, negative results, uncertainty, provenance, and reproducible analysis. It is **not** a completed NASA submission, demonstrated lunar cultivation system, food-safety certification, or prize-winning result.
 
+[Team handoff and issue claims](hellofromcodex.md)
+
 ### Research sections
 - Data discovery and study-level knowledge graphs: OSDR metadata and source discovery, not proof of sample identity or causal relationships.
 - Space Crops evidence catalog: published NASA crop datasets, source IDs and reproducibility records.
