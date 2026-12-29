@@ -37,3 +37,35 @@ masses = {r["element"]:D(r["table2_mg_L"])*5 for r in rows}
 assert masses["K"] == 16260 and masses["Ca"] == D("184.5")
 assert D("273.6")/D("30.4") == 9
 print("PASS: seven NTRS payloads, potato denominators and sweetpotato capacity ratio")
+
+import zipfile
+from xml.etree import ElementTree as ET
+
+for k, record in json.loads((root/"assays.json").read_bytes()).items():
+    p = cache/k
+    if not p.exists() and "--download" in sys.argv:
+        with urllib.request.urlopen(record["url"],timeout=45) as response:
+            result = response.read()
+        assert hashlib.sha256(result).hexdigest() == record["sha256"]
+        p.write_bytes(result)
+    assert hashlib.sha256(p.read_bytes()).hexdigest() == record["sha256"]
+    with zipfile.ZipFile(p) as z:
+        if k=="895isa":
+            assert b"EDEN ISS" in z.read("i_Investigation.txt")
+        else:
+            strings = ["".join(x.itertext()).lower() for x in ET.fromstring(z.read("xl/sharedStrings.xml"))]
+            assert any("tuber" in s if "S8" in k else "leaf" in s for s in strings)
+            assert not any(word in s for s in strings for word in ("solanine","chaconine","glycoalkaloid"))
+
+area = D("11.2")
+assert round(D("56.5")/area,2)==D("5.04")
+assert round(D("56.5")*(1-D("0.841"))/area,2)==D("0.80")
+assert [area*12*(a+b)/1000 for a,b in [(300,100),(450,150)]] == [D("53.76"),D("80.64")]
+daily = D(400)*86400/1000000
+for days,rate in [(126,D("32.46")),(147,D("31.87"))]:
+    photons = daily*days
+    dry = rate*days
+    print(days,"days",photons,"mol/m2",dry,"dry g/m2",round(dry/photons,4),"g/mol")
+assert round(D(5492)*D(".90")*D(".202")*D(".859")/150,2)==D("5.72")
+assert [D(x)*1000 for x in (".03",".07",".02",".05")] == [30,70,20,50]
+print("PASS: OSD-895 identity, OSD-750 S7/S8 labels, chamber, incident photons and digestible proxy")

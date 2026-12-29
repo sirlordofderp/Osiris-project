@@ -1,0 +1,14 @@
+{
+  "GLDS-667_metabolomics_Data_S8.xlsx": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=GLDS-667_metabolomics_Data_S8.xlsx",
+    "sha256": "b5bc9607b68f8007c99a578d50df3d42c1700403fa2ffba52557a0406f3f2ec6"
+  },
+  "GLDS-667_metabolomics_Data_S7.xlsx": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=GLDS-667_metabolomics_Data_S7.xlsx",
+    "sha256": "f1a604b5d638bd94f7b5d90d6bbf89cb96c0a5b302e09fc4a6fd90c546c8850d"
+  },
+  "895isa": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-895/download?source=datamanager&file=OSD-895_metadata_OSD-895-ISA.zip",
+    "sha256": "6e30ec49a946f55b944f63100a8b88f17ac6195f9d3617c7ce818a00d2cacf88"
+  }
+}

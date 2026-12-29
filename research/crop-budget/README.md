@@ -34,3 +34,34 @@ For water or each element in its own units, external input minus exports and los
 ## Replay
 
 Run `python check.py CACHE --download` with Python 3.11+ or omit the flag with a populated cache. [Source lock](sources.json) pins NASA PDFs or the UTF-8 abstract field where no download was listed. Hashes check source identity. Figures were read manually. No source publication files are redistributed.
+
+## FP-113 | Sweetpotato chamber balance
+
+[NASA 20100039474](https://ntrs.nasa.gov/citations/20100039474), pp. 1–2, results and Table 1. TU-82-155 produced 56.5 kg fresh storage roots on 11.2 square meters over 119 days. The quotient is 5.04 kg/m² using displayed numbers (table 5.05). At 84.1% moisture this gives approximately 0.80 kg dry/m². The reported fresh and dry harvest indices are 0.39 and 0.37. The dry component rows sum to 2.19 versus the displayed total of 2.18 kg/m². Retain the rounding difference.
+
+After canopy closure only, mean net canopy CO₂ assimilation was 0.5 kg/day across the chamber. Reported transpiration was 300–450 mL/m²/h in light and 100–150 in darkness. Applying 12 hours each gives 53.76–80.64 L per chamber day under those rates. This is an illustrative integration of rates, not measured condensate return. Neither the closure date nor a matched full-cycle recovered volume supports multiplying these numbers by 119. No oxygen or net water closure follows.
+
+[OSD-895](https://doi.org/10.26030/8556-mr78) ISA identifies Antarctic EDEN ISS in 2018. Its [cultivar and harvest records](../interfaces/FP-093.md) and the FP-112 reservoirs do not align with this clone, area and interval. No pooled chamber total.
+
+## FP-114 | Incident light and tuber production
+
+[NASA 19880002887](https://ntrs.nasa.gov/citations/19880002887) pp. 114–115, Fig. 1. Continuous 400 micromol/m²/s gives 34.56 mol/m²/day. The Norland plants were confined to 0.2 m² each. Figure labels already normalize to ground area and time. Multiply each printed rate by days for approximate cumulative dry output.
+
+| Days after transplant | Dry tuber g/m²/day | Incident mol/m² | Dry tuber g/m² | Dry g/mol |
+|---:|---:|---:|---:|---:|
+| 126 | 32.46 | 4354.56 | 4089.96 | 0.9392 |
+| 147 | 31.87 | 5080.32 | 4684.89 | 0.9222 |
+
+Later harvest has more cumulative dry mass and slightly lower average output per incident photon. These are cumulative endpoints, not a marginal light response. Do not apply the distinct interception plot or six-week Table 3 conditions. [NASA 20160013269](https://ntrs.nasa.gov/citations/20160013269) slide 28 pools five crop types. Its unlabeled points do not identify individual potato exposures. Neither source provides a matched wall-energy meter reading for the Fig. 1 endpoints. No g/kWh estimate.
+
+## FP-115 | From harvest to dietary output
+
+In the historical report p. 114 Table 1 white potato field comparison, 5492 g fresh/m² times 0.90 usable fraction times 0.202 solids times 0.859 digestible fraction divided by 150 days gives 5.72 g digestible dry matter/m²/day. The factors are specific to that comparison. Harvest index instead divides harvested organ mass by total plant mass on a common basis (see FP-113). Neither ratio identifies consumption.
+
+Delivered kcal require compatible consumed dry mass times metabolizable kcal per dry gram, or a corresponding fresh-basis pair. If an energy factor already incorporates digestibility, never apply the digestible fraction again. [OSD-750](https://doi.org/10.26030/w56j-2d69) S2's reported index uses fresh tuber divided by shoot plus tuber, excluding roots ([FP-093](../interfaces/FP-093.md)). Intake, handling losses and compatible caloric density are unresolved. No field factor transfers to the NASA pots.
+
+## FP-116 | Glycoalkaloid coverage
+
+NASA 19880002887 p. 120 reports tuber chaconine 0.03–0.07 and solanine 0.02–0.05 mg/g fresh weight, equivalent to 30–70 and 20–50 mg/kg fresh respectively. The authors refer to average field potato levels without specifying a matched population, numerical reference distribution, assay detection limits or cultivar-by-treatment pairing in that passage. Separate extrema need not co-occur.
+
+In OSD-750 Experiment 2 the S7 leaf and S8 tuber GC-MS workbook shared strings lack solanine, chaconine and glycoalkaloid labels. Table 1 elemental measurements do not fill that gap. This screen cannot exclude alternate identifiers or prove nondetection. There is no directly matched quantitative comparison in these records and no food-safety determination. [Assay locks](assays.json) record the files checked, including the EDEN ISA. The replay uses only the standard library.
