@@ -40,3 +40,46 @@ For the declared serial food route each missing edge alone cuts the route. The m
 [Counts by species and soil](establishment.csv) count pots with any survival or flowering, not individual seeds. In 280 lunar-simulant pots, 115 recorded survivors and 16 recorded flowers. Of those 115 surviving pots, 109 meet the conditional screen. We excluded all total biomass values matching either possible proxy (0.1 or 0.5 mg), without asserting every match was assigned. The paper reports seed formation for field mustard on Mars simulant and cress on Mars simulant and Earth control. S2 has no pot-level seed-set field. Flowering does not demonstrate viable offspring. OSD-750 fresh mini-tuber harvests cannot fill the seed-reserve field.
 
 Run `python evidence.py CACHE --download` with openpyxl after replaying the feedstock checks. Omit the download flag for a populated cache. Add `--write` to regenerate counts. [Source hashes](sources.json) pin the two open-access articles and Wamelink S2. Credit Ren et al. and Wamelink et al. for the original CC BY material. Only derived summaries are deposited. NASA source receipts remain in [feedstock](../feedstock/sources.json).
+
+## FP-058 | Does a pore change survive reuse?
+
+| Source | Time and measurement unit | What remains missing |
+|---|---|---|
+| [Burr-Hersey et al., Fig. 5](https://doi.org/10.1093/jxb/eraa323) | Dandelion during growth, days 14 and 28. CT near-root pore fraction 6.9% then 3.9% in terrestrial compacted sandy loam. | Root-adjacent imaging cannot supply post-removal whole-bed hydraulic function. |
+| [Hartmann](https://doi.org/10.5880/GFZ.4.4.2020.004) and [Musso](https://doi.org/10.1594/PANGAEA.949699) | Swiss forefield age strata. Water retention and conductivity cores versus chemistry horizons. [Key audit](../interfaces/FP-038.md). | Age strata are spatial comparisons. Matching age or depth cannot identify a revisited bed. |
+| [Boldrin et al.](https://doi.org/10.1007/s11104-026-08331-y) | Whole-column saturated conductivity, separate depth slices and a seven-month storage retest. [FP-040](../interfaces/FP-040.md) reports two original columns per storage arm and species. | Storage retest supplies temporal evidence but no repeated successor challenge. Slices share columns. |
+| [NASA OSD-750](https://doi.org/10.26030/w56j-2d69) | Experiment 2 S9, four unpaired starting batches and 20 terminal pot assays | No repeated post-removal functional comparison on the same bed. |
+
+Under the G2 rule, require functional success versus a matched control after removal and again on the same unit under a distinct later challenge. No reviewed record meets both. The test rejects different beds, same-time observations, reused challenge IDs, failure at follow-up and measurements during occupancy. This leaves durability unknown. This is a secondary review of the physical studies using [FP-042](../interfaces/FP-042.md) and the linked records, without new CT or core-data extraction.
+
+## FP-060 | What can constrain a second bed?
+
+Use a single accounting window and common material, quality and boundary definitions. For each resource r let S be uncommitted supply after maintaining existing beds and D demand per new bed. The number of whole new beds cannot exceed the minimum of floor(S/D) over positive demands. Check dry solids in grams, elemental N, P and K separately in grams, net water replacement in liters and energy in kWh. These are simultaneous constraints. Nutrients already in amendment count once in the corresponding elemental ledger. No addition across axes is meaningful.
+
+For interval inputs, upper supply divided by strictly positive lower demand gives an optimistic bound. Zero demand imposes no restriction. A missing positive-demand supply or unknown demand leaves the bound partial. A verified zero upper bound on one required axis still rules out a whole additional bed. With no positive demands there is no finite bound from these axes. No positive bound guarantees plant growth.
+
+[OSD-750](https://doi.org/10.26030/w56j-2d69) Experiment 1 Data S2, LMS 85% replicate C, reports 9.4 g fresh shoot plus 0.4 g fresh root. For a **synthetic** 2 g dry requirement with complete recovery, dry fractions 0.10 and 0.30 give 0.98 and 2.94 g respectively. The identical fresh record can fail or clear the dry threshold. Neither fraction is measured. Three other roots are below 0.01 g. Never treat them or absent pots as measured zero. See [FP-027](../interfaces/FP-027.md) for the LT-B01 receipt. These tests are independent of that implementation.
+
+## FP-061 | When can returns support expansion?
+
+The OSD-750 ISA records approximately 300 mL of substrate per pot. Nominal Experiment 1 compost volumes at 0%, 15% and 30% are 0, 45 and 90 mL. A 15% dose means 45 mL at initialization. This does not establish a recurring 45 mL loss. Neither the dry density nor a conversion from fresh roots to usable amendment is established.
+
+For one compatible stock with target T, retained stock B after losses, and new return R excluded from B, replacement demand is max(0,T−B). Allocate U=min(R,replacement) to maintenance. Unmet replacement is replacement−U. Free return is R−U. Conservation follows from U+(R−U)=R. If maintenance is required, any shortfall must be covered before expansion. Apply the test on every axis.
+
+Example in synthetic dry grams. T=10, B=8 and R=2 exactly maintain the bed but leave zero for another. Even R=10 leaves only 8 free. R=12 covers both. Conversely, B=10 needs no new material for maintenance. These cases disprove treating maintenance and expansion as equivalent or crediting one return twice.
+
+## FP-062 | When is a dry-organic threshold crossed?
+
+Let x(t) denote usable dry organic inventory in grams at a declared boundary. Let a(t) in [0,1] be the retained fraction and b(t) the compatible net addition in grams after maintenance, counted once at the end of the step. Use this balance only after covering withdrawals. Then
+
+    x(t+1) = a(t) x(t) + b(t)
+    x(n) = x(0) product[a(0)..a(n-1)]
+           + sum over j=0..n-1 of b(j) product[a(j+1)..a(n-1)]
+
+An empty product is one. Each addition's sensitivity is its subsequent retention product. Raising a single retention factor by delta increases terminal stock by delta times the stock before that step times all later retention factors. For nonnegative stocks and independent parameter intervals the two endpoint trajectories bound every step by monotonicity. A crossing at one step need not persist.
+
+For fixed a and b, x(n)=a^n x(0)+b(1−a^n)/(1−a) when a<1, otherwise x(0)+nb. From zero with 0<a<1 and b>0, a positive target T is reachable in finite steps exactly when T<b/(1−a). Equality is only approached. With a=0 each later stock equals b. With a=1 and b=0 the initial stock persists. The zero target already holds.
+
+Synthetic additions 4,1,2 with retention 1,0.5,1 end at 5. Moving the loss to the last step ends at 4.5 despite identical cumulative additions and retention product. Neither Wamelink S2 gross dry harvest (reserve attribution unresolved) nor NASA S2 fresh residue supplies b(t) or the carryover series. No observed production ceiling or time to a new bed follows. C15 was not identified as a standalone artifact in this checkout. The fixed case here is derived and tested independently.
+
+Run `python budget.py CACHE` after the source download above for FP-058 and FP-060 through FP-062. It checks the pinned NASA S2 file, the counterexamples and 312 exact constant-case comparisons. The computational controls use illustrative values only.

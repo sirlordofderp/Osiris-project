@@ -10,5 +10,9 @@
   "ren": {
     "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1849237/xml/nlm",
     "sha256": "ea5b38bc7ba06d68b4790db335d8d81cf964979464e8ced3a603fe53578e60fa"
+  },
+  "LSDS-165_PlantGrowth_Data_S2.xlsx": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_PlantGrowth_Data_S2.xlsx",
+    "sha256": "3e19f2fe743c4040ef8888d4e838a7805a5b55f18d3cb010d2f97efacab2abfd"
   }
 }
