@@ -40,5 +40,17 @@
     "url": "https://ntrs.nasa.gov/api/citations/20040089941",
     "scope": "abstract UTF-8",
     "sha256": "184439975bc6064a15ddf6c46f4024e9a9e9c1cf134dc0457753967e2a33f2ef"
+  },
+  "20240001605": {
+    "title": "Lunar Soil Enrichment for Plant Production: WILD (Waste Improved Lunar Dirt)",
+    "url": "https://ntrs.nasa.gov/api/citations/20240001605/downloads/WILD_Pitts.pdf",
+    "scope": "PDF",
+    "sha256": "c3f5e12e8763abebace1b818142d5535f21378a8f2a422ec68d6551e6a772676"
+  },
+  "20250008719": {
+    "title": "Advancing Regolith-Based Agriculture Through Simulant Characterization and Hydraulic Modeling",
+    "url": "https://ntrs.nasa.gov/api/citations/20250008719/downloads/Brozovich_IAC-25-A3-2C-10.pdf",
+    "scope": "PDF",
+    "sha256": "05ded76ec462fc4e6c18f228c2f20c26cfe591fcf5dce0b60534698aab0ef6c4"
   }
 }

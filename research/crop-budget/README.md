@@ -65,3 +65,25 @@ Delivered kcal require compatible consumed dry mass times metabolizable kcal per
 NASA 19880002887 p. 120 reports tuber chaconine 0.03–0.07 and solanine 0.02–0.05 mg/g fresh weight, equivalent to 30–70 and 20–50 mg/kg fresh respectively. The authors refer to average field potato levels without specifying a matched population, numerical reference distribution, assay detection limits or cultivar-by-treatment pairing in that passage. Separate extrema need not co-occur.
 
 In OSD-750 Experiment 2 the S7 leaf and S8 tuber GC-MS workbook shared strings lack solanine, chaconine and glycoalkaloid labels. Table 1 elemental measurements do not fill that gap. This screen cannot exclude alternate identifiers or prove nondetection. There is no directly matched quantitative comparison in these records and no food-safety determination. [Assay locks](assays.json) record the files checked, including the EDEN ISA. The replay uses only the standard library.
+
+## FP-117 | Concentration versus food stock
+
+[NASA 20040089941](https://ntrs.nasa.gov/citations/20040089941) compares rice, wheat and white potato in the field and controlled environments. The archived abstract describes higher total and nonprotein nitrogen particularly in vegetative organs, nitrate exclusion from grains and tubers, and changes in mineral concentrations. It supplies no matched edible dry mass and concentration table. Nonprotein nitrogen belongs within total nitrogen. Protein nitrogen requires compatible subtraction and protein mass requires its own evidence or documented conversion. A vegetative response cannot supply a tuber value.
+
+For one matched harvest, stock in mg = concentration in mg/kg dry × dry grams / 1000. For positive baselines the stock ratio is the concentration ratio times the dry mass ratio. Synthetic checks show that doubling dry mass at half concentration preserves stock. A 20% concentration gain with half the dry mass lowers stock by 40%. No observed dilution effect is estimated. [OSD-750](https://doi.org/10.26030/w56j-2d69) S2 has 27 fresh harvests in Experiment 1. Experiment 2 Table 1 dry tissue summaries and [S7 harvest keys](../feedstock/pot-links.csv) lack matching individual dry organ masses. Even separately known means would omit covariance.
+
+## FP-122 to FP-124 | WILD evidence by endpoint
+
+[Pitts et al., NASA 20240001605](https://ntrs.nasa.gov/api/citations/20240001605/downloads/WILD_Pitts.pdf) is a two-page summary. Page 1 identifies endpoints and material. Page 2 discusses a separate surface observation and contains no outcome table. The pinned PDF matches [FP-121](../interfaces/FP-121.md). The following are coverage results for this release only.
+
+| Issue | Reported support | Missing information and consequence |
+|---|---|---|
+| FP-122 | P and K recovery were investigated with JSC-1A. Compost is an external input in the mixture work. | Neither element has a numeric recovery, unit, calibration, starting mineral stock, input ledger, recovery denominator or final partition here. No mineral-derived fraction can be assigned. The separate component studies cannot be combined into one inventory. |
+| FP-123 | A preliminary microgreen comparison involved JSC-1A and compost mixtures. Biomass yield was an objective. | No species-by-treatment roster, sowing count, germination numerator, survival denominator, harvest date or biomass values. No demonstrated mature tuber or repeated-bed endpoint. |
+| FP-124 | Retention measurements and microgreen observations are described for mixtures. | No treatment IDs with paired retention units and plant outcomes. Zero publicly matchable pairs, unknown experimental count. A correlation is undefined. |
+
+OSD-750 Experiment 1 used potato mini-tubers, LMS-1E or terrestrial soil, and 36 planned pots. Its recorded harvests cannot supply WILD germination rates. Experiment 2 includes amended JSC-1A, but no lot, bed or measurement time links it to WILD. The S9 soil phosphorus and potassium values are extraction concentrations with a different denominator. No shared quantitative endpoint supports combining the trials.
+
+[NASA 20250008719](https://ntrs.nasa.gov/citations/20250008719) pp. 6–7 Fig. 4 and Tables 3–4 show cumulative water transfer and pressure-head behavior over time for LMS-1 and LHS-1. Neither material is an identified WILD mixture. Neither a transfer curve nor a duration is hydraulic conductivity at a given head or water retained at a given suction. See [FP-107](../interfaces/FP-107.md) for the pressure-unit discrepancy. Association would require aligned mixture, support, time and outcome keys, which are absent.
+
+The checks verify pinned file identities and arithmetic, not experimental validity. The WILD endpoint review and figure readings are manual. The full-text links and locks identify the exact records used. Abstract-only locks do not certify access to underlying journal tables.

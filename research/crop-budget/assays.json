@@ -10,5 +10,9 @@
   "895isa": {
     "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-895/download?source=datamanager&file=OSD-895_metadata_OSD-895-ISA.zip",
     "sha256": "6e30ec49a946f55b944f63100a8b88f17ac6195f9d3617c7ce818a00d2cacf88"
+  },
+  "LSDS-165_PlantGrowth_Data_S2.xlsx": {
+    "url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_PlantGrowth_Data_S2.xlsx",
+    "sha256": "3e19f2fe743c4040ef8888d4e838a7805a5b55f18d3cb010d2f97efacab2abfd"
   }
 }
