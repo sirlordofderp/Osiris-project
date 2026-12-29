@@ -83,3 +83,42 @@ For fixed a and b, x(n)=a^n x(0)+b(1−a^n)/(1−a) when a<1, otherwise x(0)+nb.
 Synthetic additions 4,1,2 with retention 1,0.5,1 end at 5. Moving the loss to the last step ends at 4.5 despite identical cumulative additions and retention product. Neither Wamelink S2 gross dry harvest (reserve attribution unresolved) nor NASA S2 fresh residue supplies b(t) or the carryover series. No observed production ceiling or time to a new bed follows. C15 was not identified as a standalone artifact in this checkout. The fixed case here is derived and tested independently.
 
 Run `python budget.py CACHE` after the source download above for FP-058 and FP-060 through FP-062. It checks the pinned NASA S2 file, the counterexamples and 312 exact constant-case comparisons. The computational controls use illustrative values only.
+
+## FP-063 | Which allocation maximizes a declared harvest proxy?
+
+[OSD-750](https://doi.org/10.26030/w56j-2d69), Experiment 1 S2, supplies four, three and five recorded harvests among six planned pots per LMS tier (100%, 85%, 70% simulant). Read the left-hand Total Tuber Mass column once per treatment and replicate, in fresh grams. Do not add the individual tuber list. Preserve the unamended records despite the [narrative discrepancy](../interfaces/FP-025.md). Use recorded-pot means y only as conditional coefficients. Missing pots have no assigned outcome. Neither the assumed independence of slots nor resource sufficiency is measured.
+
+Declare an illustrative budget of two pot-equivalent slots and 90 mL amendment. Let x be nonnegative continuous allocations among the three existing tiers and v=(0,45,90) mL per slot. Maximize y·x subject to sum(x)≤2 and v·x≤90. The dual minimizes 2u+90p with nonnegative slot and volume prices satisfying u+pv(i)≥y(i). Multiplying these inequalities by x and summing proves the upper bound.
+
+For ordered nonnegative coefficients (a,b,c), take u=a and p=max((b−a)/45,(c−a)/90). Choose (1,0,1) if a+c≥2b and (0,2,0) otherwise. In both cases the primal equals the dual bound. The pinned S2 recorded means passed the ordering and equality checks locally. Study-specific outputs remain in private staging. For synthetic coefficients (1,3,7) the bound is 8 fresh proxy grams and (1,0,1) attains it. This allocates nominal slots across tiers. It predicts neither a new soil mixture nor safe edible yield.
+
+## FP-064 | How much could be reserved for another use?
+
+For the same model, diverting q mL from the shared amendment budget lowers the upper bound to 2u+(90−q)p. With required proxy floor F above 2u and no higher than the original optimum, q≤90−(F−2u)/p. The bound is attainable in the continuous proxy by interpolation between two zero-amendment slots and the certified allocation. A floor at or below 2u allows reservation of all 90 mL. A floor above the optimum is infeasible even without diversion. With p=0 these two cases exhaust the possibilities. Fractional solutions do not certify whole-pot allocations.
+
+For the synthetic (1,3,7) example a 5 g floor permits 45 mL reservation. This is an opportunity budget only. Additional energy, feedstock quality or nutrient requirements may tighten it. [The organ audit](#fp-054--does-organ-chemistry-establish-recoverable-mass) supplies no verified recovered stream. Apply no co-product credit and deduct reserved material once, after maintenance.
+
+## FP-065 | Can the favorable outcomes occur together?
+
+For each admissible scenario w retain the same missing-pot assignment for fresh yield and fresh residue, with matched dry fractions and loss assumptions where known. For planned-pot yield use (observed sum + sum of missing yields)/6. For residues keep shoot plus root, with each censored root in [0,0.01) g. Missing harvests and censored measurements differ. No finite upper cap for an unobserved pot is supplied by an observed maximum. No joint probability law is inferred.
+
+For a fixed allocation let feasible(x,w) require the proxy floor and every resource inequality in w. Robust choices pass every scenario. Optimistic choices pass at least one complete scenario. Equivalently maximize the worst or best scenario proxy subject to the corresponding feasibility rule. A robust choice is fixed before learning w. A Cartesian envelope can add unsupported combinations, so robust feasibility can shrink and optimistic feasibility can expand.
+
+Synthetic pairs (1 g dry, 3 g N) and (3 g dry, 1 g N) both fail a simultaneous (2,2) requirement. The rectangular envelope admits (3,3). In a separate example with two substitutable flows in identical units, both pairs supply 4 combined, but the rectangle permits 2. Neither example asserts dependence in the NASA measurements.
+
+## FP-066 | Which missing facts would change the decision?
+
+Use a conjunction of adequate usable dry return D, nitrogen stock N and reserve-adjusted establishment E. Hold other requirements satisfied for this diagnostic. A single failure rejects the scenario. Otherwise every requirement must pass to accept it. These are hypothetical decision cases defined before scoring. They are not estimates of mission frequencies.
+
+| Case | D | N | E |
+|---|---|---|---|
+| Maintenance shortfall test | ? | pass | pass |
+| Return and pioneer provenance both unresolved | ? | pass | ? |
+| Nitrogen-limited candidate | pass | ? | pass |
+| New-bed initialization | ? | pass | pass |
+| Pioneer provenance alone | pass | pass | ? |
+| Already dry-deficient | fail | ? | ? |
+
+Count newly decided cases after resolving one unknown axis at a time. A failing versus passing answer resolves respectively **3 or 2** for D, **2 or 1** for E and **1 or 1** for N. With equal case weights, D weakly dominates both alternatives under either answer. E and N tie on guaranteed resolutions. D appears twice alone because maintenance and expansion are separate decisions. Removing either case reduces its counts by one. There is no probability-weighted ranking without priors, observation costs and a loss function. The priorities reflect the [fresh-only records](../interfaces/FP-023.md), [reserve gap](../interfaces/FP-017.md) and [open nitrogen boundary](../interfaces/FP-020.md).
+
+Run `python portfolio.py` to check the illustrative certificates, extreme cases and resolution counts. The named S05 and C14 implementations were unavailable as standalone files in this checkout. These are independent checks of the stated contracts. No competition entry text or study-specific optimized portfolio is included.
