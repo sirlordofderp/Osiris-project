@@ -1,0 +1,14 @@
+{
+  "wam": {
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0103138.s002",
+    "sha256": "caedacc76e245664d3acae0ecf92c7485712fb1d99292a3879a14bedf235a57f"
+  },
+  "wamxml": {
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0103138&type=manuscript",
+    "sha256": "6cab40ec73a72a9b73fe7cde6cc2fd45fe2266f631f3f0b40826d5643bd3b0b8"
+  },
+  "ren": {
+    "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1849237/xml/nlm",
+    "sha256": "ea5b38bc7ba06d68b4790db335d8d81cf964979464e8ced3a603fe53578e60fa"
+  }
+}
