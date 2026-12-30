@@ -22,6 +22,11 @@ This repository documents research, negative results, uncertainty, provenance, a
 5. Source-specific license and data terms apply; do not redistribute restricted or unclear source material. Provide public source pointers, acquisition notes and reproducibility checks when redistribution is not permitted. Private author records and unrelated projects are not part of this repository.
 6. No actual cultivation or industrial process is claimed; the project is an analysis of existing evidence.
 
+### Reading the roadmap
+- [All roadmap questions](https://github.com/sirlordofderp/Osiris-project/issues?q=is%3Aissue) and [closed questions](https://github.com/sirlordofderp/Osiris-project/issues?q=is%3Aissue+is%3Aclosed) provide the live counts. A closed issue can document a verified evidence gap; it does not mean a proposed intervention or a general scientific hypothesis has been proven.
+- Reviewed source and measurement-boundary notes are available in [research/interfaces](research/interfaces/). Some earlier issues link to shared evidence packages rather than one file per issue. Open issues may already contain partial receipts; navigate from the issue discussion to the exact evidence and limitations.
+- Research breadth and issue count are not scoring claims or evidence of contest selection. The specific proposal and any unpublished results require their own review and dissemination checks.
+
 ### Challenge
 Official [Data to Discovery challenge](https://www.drivendata.org/competitions/314/data-to-discovery-propose/) and [problem/data rules](https://www.drivendata.org/competitions/314/data-to-discovery-propose/page/996/). Phase 1 proposes work grounded in OSDR data; subsequent analysis and publication phases are conditional on selection. We will disclose AI assistance and preserve human responsibility for the research and submission. This repository is independent research, not affiliated with or endorsed by NASA or DrivenData.
 
