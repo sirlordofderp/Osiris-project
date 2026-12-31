@@ -61,3 +61,10 @@ assert paired-{"".join(k.split("_")[1:]) for k in direct}=={"ADKC","ADKD","ADKE"
 for r in rna:
     assert set(r["Raw Data File"].split(", "))<=fastq
 print("202:",sorted(direct))
+
+paper = " ".join(ET.parse(cache/"article").getroot().itertext())
+assert "Replicate A of the OPRH4W30 treatment was removed" in paper
+assert not any("count" in r["file_name"].lower() for r in files)
+assert "EXP2_OPR_A" in direct
+s5 = list(openpyxl.load_workbook(source("MOESM6"),read_only=True,data_only=True).active.values)
+assert list(s5[3][1:7])==["baseMean","log2FoldChange","lfcSE","stat","pvalue","padj"]

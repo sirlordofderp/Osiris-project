@@ -30,3 +30,7 @@ Reference-arm OPRH4W30, LHS-1E and JSC-1A recur in experiment 2. Do not silently
 | NUW | - | - | - | - | - |
 
 17 direct links among 30 harvests. All 34 paired-end file references exist. Three additional Adkins pairs are absent from the ISA transcription table. Quarantine these from direct plant joins. The article's PCA exclusion of OPR A leaves 16 direct records for a published-inclusion sensitivity screen. This count does not reconstruct the authors' design matrix.
+
+## FP-203 | Excluded replicate
+
+Handy et al., RNA methods, exclude OPR A after PCA. The library is listed and paired. Removing it reduces OPR coverage from four to three, a quarter of that arm. OSD-750's 63-file manifest supplies raw reads and QC. The original sample-by-gene count matrix, complete fitting settings and a fit retaining A were not located in the manifest or Data S5/S6. S5 contains fitted summaries only. The same-model influence on coefficients, uncertainty and calls is therefore unidentified. A fresh alignment would constitute a separate analysis. No automatic removal rule or assumption of negligible influence.
