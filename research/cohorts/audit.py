@@ -93,3 +93,12 @@ for arm in arms:
     print(arm,len(deg[arm]),len(core),len(core-set(deg[arm])),len(set(deg[arm])-core))
 assert [len(deg[a]) for a in arms]==[360,958,1397,124]
 assert all(0<=float(r[5])<0.05 for v in deg.values() for r in v.values())
+def sign(r):
+    return (r[1]>0)-(r[1]<0)
+
+for x,y in combinations(arms,2):
+    both = deg[x].keys() & deg[y].keys()
+    counts = Counter(sign(deg[x][g])*sign(deg[y][g]) for g in both)
+    uncertain = sum(any(abs(deg[a][g][1])<=1.96*deg[a][g][2] for a in (x,y)) for g in both)
+    print(x,y,len(both),counts[1],counts[-1],counts[0],uncertain,len(deg[x])+len(deg[y])-2*len(both))
+print("4-way",len(set.intersection(*(set(v) for v in deg.values()))))

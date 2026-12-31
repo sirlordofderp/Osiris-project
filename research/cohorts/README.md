@@ -51,3 +51,18 @@ No duplicated S5 key within contrast. The replay rejects duplicates before joins
 ## FP-205 | Discovery denominators
 
 S5 row 3 labels contrasts with ADK, row 4 labels DESeq2 estimates, standard errors and adjusted p-values. All listed values meet the paper's adjusted p < 0.05 rule. Counts above reproduce its four discovery totals. Neither the full tested rows, independent filtering masks, nor the exact adjustment configuration are supplied. An absent gene can be untested, filtered or nonsignificant. No shared tested denominator, discovery fraction, confidence interval or stress ranking is identified. The union of hits would condition on selection.
+
+## FP-206 | Direction on published overlap
+
+Compare S5 log2FoldChange signs as printed with common ADK orientation. Nine genes occur in all four lists.
+
+| Pair | Both | Same | Opposite | Zero ties | One only |
+|---|---:|---:|---:|---:|---:|
+| LHS JSC |86|86|0|0|1146|
+| LHS LMS |217|216|1|0|1323|
+| LHS OPR |55|55|0|0|374|
+| JSC LMS |212|211|1|0|1931|
+| JSC OPR |31|30|1|0|1020|
+| LMS OPR |65|65|0|0|1391|
+
+No overlapping estimate plus or minus 1.96 reported SE interval touches zero. This descriptive check is selection-biased, shares a control and supplies no simultaneous coverage. One-only entries have unknown other sign. Complete tested-support concordance remains unidentified. No shared mechanism follows.
