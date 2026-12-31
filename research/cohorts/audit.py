@@ -68,3 +68,26 @@ assert not any("count" in r["file_name"].lower() for r in files)
 assert "EXP2_OPR_A" in direct
 s5 = list(openpyxl.load_workbook(source("MOESM6"),read_only=True,data_only=True).active.values)
 assert list(s5[3][1:7])==["baseMean","log2FoldChange","lfcSE","stat","pvalue","padj"]
+
+from itertools import combinations
+arms = ("LHS","JSC","LMS","OPR")
+def unique(pairs):
+    result = {}
+    for k,v in pairs:
+        if k in result:
+            raise ValueError(k)
+        result[k] = v
+    return result
+try:
+    unique([("x",1),("x",2)])
+except ValueError:
+    pass
+else:
+    raise AssertionError("duplicate admitted")
+deg = {arm:unique((r[i],r[i+1:i+7]) for r in s5[4:] if r[i]) for arm,i in zip(arms,range(0,32,8))}
+s6 = list(openpyxl.load_workbook(source("MOESM7"),read_only=True,data_only=True).active.values)
+go = {arm:unique((r[1],set(r[11].split("/"))) for r in s6[a:b]) for arm,a,b in
+      zip(arms,[4,13,22,45],[10,19,42,52])}
+for arm in arms:
+    core = set.union(*go[arm].values())
+    print(arm,len(deg[arm]),len(core),len(core-set(deg[arm])),len(set(deg[arm])-core))

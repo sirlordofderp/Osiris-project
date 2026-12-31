@@ -34,3 +34,16 @@ Reference-arm OPRH4W30, LHS-1E and JSC-1A recur in experiment 2. Do not silently
 ## FP-203 | Excluded replicate
 
 Handy et al., RNA methods, exclude OPR A after PCA. The library is listed and paired. Removing it reduces OPR coverage from four to three, a quarter of that arm. OSD-750's 63-file manifest supplies raw reads and QC. The original sample-by-gene count matrix, complete fitting settings and a fit retaining A were not located in the manifest or Data S5/S6. S5 contains fitted summaries only. The same-model influence on coefficients, uncertainty and calls is therefore unidentified. A fresh alignment would constitute a separate analysis. No automatic removal rule or assumption of negligible influence.
+
+## FP-204 | Gene identity
+
+The paper names Spud DB DM v6.1 doubled monoploid reference and GO annotations. A dated GO snapshot and full source annotation/count tables are absent from the inspected release. Thus unique, ambiguous and unmapped counts for that full join are unknown. Instead audit exact IDs in Handy Data S5 versus the union of S6 core_enrichment IDs in the same arm.
+
+| Arm | Distinct S5 | Distinct core | Core only | S5 only |
+|---|---:|---:|---:|---:|
+| LHS | 360 | 68 | 17 | 309 |
+| JSC | 958 | 218 | 65 | 805 |
+| LMS | 1397 | 492 | 106 | 1011 |
+| OPR | 124 | 68 | 51 | 107 |
+
+No duplicated S5 key within contrast. The replay rejects duplicates before joins and retains legitimate multiple GO memberships separately. Core-only IDs can occur in ranked enrichment outside a significant list. Absence from a core list does not imply annotation failure.
