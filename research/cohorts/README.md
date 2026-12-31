@@ -15,3 +15,18 @@ Team Codex, 2026-12-31. Run `python audit.py CACHE --download` with Python 3.11+
 | Harvest | 57 biomass | 27 and 30 across experiments |
 
 Reference-arm OPRH4W30, LHS-1E and JSC-1A recur in experiment 2. Do not silently equate planned EJSC-1A with released LMS-1E. For each of the nine additional genotypes all planned growth, physiology, tuber chemistry and yield comparisons on LHS-1E and EJSC-1A are unavailable in this release. The aim does not name them individually. Their completion elsewhere is unknown. No genotype interaction estimate.
+
+## FP-202 | Which harvested plants have a documented RNA assay?
+
+[OSD-750 file list](https://osdr.nasa.gov/osdr/data/osd/files/750), ISA transcription table, sample table and transformed Table S7. Each cell below identifies a harvest replicate. D = day-39 leaf RNA sample directly linked by ISA Source Name to day-59 tuber harvest. F = paired files with matching labels only. A dash means no pair located, not failed sequencing. X is a D omitted from published modeling.
+
+| Arm | A | B | C | D | E |
+|---|---|---|---|---|---|
+| ADK | D | - | F | F | F |
+| JSC | D | D | D | D | - |
+| LHS | - | D | D | D | D |
+| LMS | D | - | D | D | D |
+| OPR | X | - | D | D | D |
+| NUW | - | - | - | - | - |
+
+17 direct links among 30 harvests. All 34 paired-end file references exist. Three additional Adkins pairs are absent from the ISA transcription table. Quarantine these from direct plant joins. The article's PCA exclusion of OPR A leaves 16 direct records for a published-inclusion sensitivity screen. This count does not reconstruct the authors' design matrix.

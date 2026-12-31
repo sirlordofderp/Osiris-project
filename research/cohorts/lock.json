@@ -54,5 +54,9 @@
   "isa": [
     "https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=OSD-476_metadata_OSD-476-ISA.zip",
     "bd9d7a08e302db31ee3363b99e2a8c84fe780a8355ccc5ddb6a0f01ebe01cdf4"
+  ],
+  "r750": [
+    "https://osdr.nasa.gov/osdr/data/osd/files/750",
+    "3e57ddc522de394fcce1d7356eb1202da55111e31e3e1fe6ca2d3d2e38acada4"
   ]
 }

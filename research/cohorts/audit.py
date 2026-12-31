@@ -48,3 +48,16 @@ for assay,n in zip(("transcription","germination","photosynthesis","metabolite-p
     observed = records(z,assay)
     assert len(observed)==n and all(r["Sample Name"] in keys for r in observed)
 print("201: 173 sample IDs, one cultivar, five assay classes")
+
+rna = records(z,"transcription")
+direct = {keys[r["Sample Name"]] for r in rna}
+harvest = {keys[r["Sample Name"]]:r for r in table("TableS7_TRANSFORMED")}
+files = json.loads((cache/"r750").read_bytes())["studies"]["OSD-750"]["study_files"]
+fastq = {r["file_name"] for r in files if r["file_name"].endswith(".fastq.gz")}
+assert len(fastq)==40 and len(harvest)==30 and len(direct)==17 and direct<=harvest.keys()
+paired = {s.split("_")[2] for s in fastq}
+assert all({f"GLDS-667_rna-seq_{s}_R{m}_raw.fastq.gz" for m in (1,2)}<=fastq for s in paired)
+assert paired-{"".join(k.split("_")[1:]) for k in direct}=={"ADKC","ADKD","ADKE"}
+for r in rna:
+    assert set(r["Raw Data File"].split(", "))<=fastq
+print("202:",sorted(direct))
