@@ -1,0 +1,58 @@
+{
+  "OSD-750_metadata_OSD-750-ISA.zip": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_metadata_OSD-750-ISA.zip",
+    "ac244abb394380250ed0183c9917089fe36a9e621861ea874fb457e9ff308955"
+  ],
+  "LSDS-165_Photosynthesis_Goyer2026_Data3_TRANSFORMED.csv": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_Photosynthesis_Goyer2026_Data3_TRANSFORMED.csv",
+    "db73fb983903a53518656e3e7e7a1df2779f424f0be9abf22673e419ac6e0e82"
+  ],
+  "LSDS-165_Photosynthesis_Data_S3.xlsx": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_Photosynthesis_Data_S3.xlsx",
+    "4cecb8350ea3af01b620716804657a3895145106534138fb988192745aa8fcbb"
+  ],
+  "LSDS-165_PlantGrowth_Goyer2026_Data2_TRANSFORMED.csv": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_PlantGrowth_Goyer2026_Data2_TRANSFORMED.csv",
+    "4ffe5033ba5c086c2edc1ba0e6f4717598a6bc10d9de6932999bd36e4a4479e1"
+  ],
+  "LSDS-165_PlantGrowth_Goyer2026_TableS7_TRANSFORMED.csv": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_PlantGrowth_Goyer2026_TableS7_TRANSFORMED.csv",
+    "3f6e6c3a25cda54e6b73753f98e6fd5e7010665f9cd752033761c6f711d43dc0"
+  ],
+  "OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=OSD-750_sup_Goyer2026_Data9_TRANSFORMED.csv",
+    "6856e9e83bcb46658d9d6b16f9a075f5122577fb0772fbc82ac4c8c9ad6894c3"
+  ],
+  "LSDS-165_multispectral-image-analysis_Goyer2026_Data4_TRANSFORMED.csv": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_multispectral-image-analysis_Goyer2026_Data4_TRANSFORMED.csv",
+    "1075640c4c6cbb913e673835211438fe3e8f037ab7868af78f313b3231427ec3"
+  ],
+  "LSDS-165_multispectral-image-analysis_Goyer2026_Data1_TRANSFORMED.csv": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=LSDS-165_multispectral-image-analysis_Goyer2026_Data1_TRANSFORMED.csv",
+    "94ef09f7ff6824aa2a34841b78ef58c5f04b0d56006f0fcef227d3721dd3be5c"
+  ],
+  "GLDS-667_metabolomics_Data_S8.xlsx": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=GLDS-667_metabolomics_Data_S8.xlsx",
+    "b5bc9607b68f8007c99a578d50df3d42c1700403fa2ffba52557a0406f3f2ec6"
+  ],
+  "GLDS-667_metabolomics_Data_S7.xlsx": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-750/download?source=datamanager&file=GLDS-667_metabolomics_Data_S7.xlsx",
+    "f1a604b5d638bd94f7b5d90d6bbf89cb96c0a5b302e09fc4a6fd90c546c8850d"
+  ],
+  "article": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13785568.1/PMC13785568.1.xml",
+    "136ca638cb807c5f88e69355f2268d76c65f8b3087c9a3dd8e955be971f71b7a"
+  ],
+  "41526_2026_668_MOESM6_ESM.xlsx": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13785568.1/41526_2026_668_MOESM6_ESM.xlsx",
+    "5519e15b1169da2932d70203f105bfb2e773cd0607bc5c99c5eb986b108fb336"
+  ],
+  "41526_2026_668_MOESM7_ESM.xlsx": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13785568.1/41526_2026_668_MOESM7_ESM.xlsx",
+    "3114891cd646d31f304ac51fa85b2ab6f5edf381a361a6c9cdebc588db869a06"
+  ],
+  "isa": [
+    "https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=OSD-476_metadata_OSD-476-ISA.zip",
+    "bd9d7a08e302db31ee3363b99e2a8c84fe780a8355ccc5ddb6a0f01ebe01cdf4"
+  ]
+}
