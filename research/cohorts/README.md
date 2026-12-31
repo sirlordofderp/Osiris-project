@@ -66,3 +66,7 @@ Compare S5 log2FoldChange signs as printed with common ADK orientation. Nine gen
 | LMS OPR |65|65|0|0|1391|
 
 No overlapping estimate plus or minus 1.96 reported SE interval touches zero. This descriptive check is selection-biased, shares a control and supplies no simultaneous coverage. One-only entries have unknown other sign. Complete tested-support concordance remains unidentified. No shared mechanism follows.
+
+## FP-207 | Shared pathway versus shared genes
+
+S6 blocks (Excel rows 5–10, 14–19, 23–42, 46–52) report 6, 6, 20 and 7 GO terms respectively in FP-204 order. All have p.adjust below 0.05. The field qvalue is separate. GO:0016301 alone overlaps all four lists. Its four core lists have 14, 70, 48 and 14 unique IDs. Only two occur in all four, among 116 distinct IDs. Removing those two would erase the four-way core intersection, but cannot establish loss of enrichment. Membership is from core_enrichment, distinct from setSize. The paper identifies clusterProfiler GSEA. Full ranked input, GO version, background membership and correction options are missing. Alternative-background significance is unidentified.

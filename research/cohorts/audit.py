@@ -102,3 +102,8 @@ for x,y in combinations(arms,2):
     uncertain = sum(any(abs(deg[a][g][1])<=1.96*deg[a][g][2] for a in (x,y)) for g in both)
     print(x,y,len(both),counts[1],counts[-1],counts[0],uncertain,len(deg[x])+len(deg[y])-2*len(both))
 print("4-way",len(set.intersection(*(set(v) for v in deg.values()))))
+kinase = [v["GO:0016301"] for v in go.values()]
+assert set.intersection(*(set(v) for v in go.values()))=={"GO:0016301"}
+assert [len(k) for k in kinase]==[14,70,48,14]
+assert len(set.intersection(*kinase))==2 and len(set.union(*kinase))==116
+assert all(float(r[7])<0.05 for r in s6 if str(r[1]).startswith("GO:"))
