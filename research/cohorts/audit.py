@@ -91,3 +91,5 @@ go = {arm:unique((r[1],set(r[11].split("/"))) for r in s6[a:b]) for arm,a,b in
 for arm in arms:
     core = set.union(*go[arm].values())
     print(arm,len(deg[arm]),len(core),len(core-set(deg[arm])),len(set(deg[arm])-core))
+assert [len(deg[a]) for a in arms]==[360,958,1397,124]
+assert all(0<=float(r[5])<0.05 for v in deg.values() for r in v.values())

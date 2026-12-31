@@ -47,3 +47,7 @@ The paper names Spud DB DM v6.1 doubled monoploid reference and GO annotations. 
 | OPR | 124 | 68 | 51 | 107 |
 
 No duplicated S5 key within contrast. The replay rejects duplicates before joins and retains legitimate multiple GO memberships separately. Core-only IDs can occur in ranked enrichment outside a significant list. Absence from a core list does not imply annotation failure.
+
+## FP-205 | Discovery denominators
+
+S5 row 3 labels contrasts with ADK, row 4 labels DESeq2 estimates, standard errors and adjusted p-values. All listed values meet the paper's adjusted p < 0.05 rule. Counts above reproduce its four discovery totals. Neither the full tested rows, independent filtering masks, nor the exact adjustment configuration are supplied. An absent gene can be untested, filtered or nonsignificant. No shared tested denominator, discovery fraction, confidence interval or stress ranking is identified. The union of hits would condition on selection.
